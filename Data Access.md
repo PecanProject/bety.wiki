@@ -1,43 +1,18 @@
-## Data access
-
 Data is made available for analysis after it is submitted and reviewed by a database administrator. These data are suitable for basic scientific research and modeling. All reviewed data are made publicly available after publication to users of BETY-db who are conducting primary research. Access to these raw data is provided to users based on affiliation and contribution of data.
 
-### Search Box
+## Searching Primary Data
 
-The search box allows for a trait or yield to be entered, which yields the following screen and narrowed search options:
+### Text Search
+
+### Map Search
+
+
 ![alt text](figures/searchbox.png)
 
-### Access Maps
+### Downloading Results
 
-There are five different search and data output methods that can be utilized under the Maps tab:
-![alt text](figures/accessmaps.png)
+## Searching Model Predictions
 
-- Sites by Species
-
-The Sites by Species map allows groups to be searched by selecting criteria from a drop-down menu or by a common name or genus entered into the search bar below the map. Both methods of search show the location of the site on the map and the location details underneath the map.
-
-- Search for Sites
-
-Utilizing the drop-down menu for radius distances of 20, 40, 60, 80, 100, or 200 miles and then clicking on a location on the map presents sites within that range from the point. Site city, state, country, latitude, longitude, mean annual temperature, mean annual precipitation, and elevation are displayed under the map for each site and can be used to further narrow the output
-
-- Traits from Sites
-
-The Sites with Trait Data map displays all of the sites that have trait data in the database. Clicking on a site's button provides the name of the site, and the species, cultivar, and citation(s) affiliated with that site, all of which link to more detailed information. The traits link connects to a full listing of traits for the site with all available information for the traits.
-
-- Location Yield
-
-The Location Yield map narrows model output by yield, evapotranspiration, and production cost. Yield and evapotranspiration can be narrowed by species and then county (displays longitude, latitude, and yield in text format) or gridded (displays state, county, and yield in a text format). Production cost can yield county data, as well as a least cost yield listing. A fullscreen button enables viewing of the map in greater detail.
-![alt text](figures/yield.png)
-
-
-### CSV Downloads
-
-Data can be downloaded as a .csv= file, and data from previously published syntheses can be downloaded without login. For example, to download all of the Switchgrass (Panicum virgatum L.) yield data,
-
-Open the BETY homepage www.betydb.org
-Select Species under BETYdb
-Select Yields under BETYdb
-To download all records as a comma-delimited (.csv) file, scroll down and select the link http://ebi-forecast.igb.uiuc.edu/bety/maps/yields?format=csv&species=938 *(In CSV Format)
 
 ### JSON, CVS, and XML API
 
