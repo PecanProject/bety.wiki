@@ -9,12 +9,6 @@ You will need to create the following accounts:
 * GitHub https://github.com/  
 * Mendeley www.mendeley.com/ 
 
-                                   
-
-
-<a id="Using Mendeley"></Using Mendeley> 
-![alt text](figures/mendeley.png)
-
 Mendeley provides a central location for the collection, annotation, and tracking of the journal articles that we use. Features of Mendeley that are useful to us include: 
 * Collaborative annotation & notes sharing
     * Text highlighter   
