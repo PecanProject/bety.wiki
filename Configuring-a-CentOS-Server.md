@@ -8,6 +8,8 @@ BETYdb runs on a Red Hat Enterprise Linux version 5.8 Server. To simulate this e
 2. Both this wiki and the PEcAn wiki include information to installing BETYdb _and_ PEcAn. If you don't plan to use PEcAn ... there is no need to install R, netCDF, Fortran, ED2, BioCro, Sipnet.  
 3. Ideally ... we would have a cross-platform script like [ghgvc.sh](https://github.com/ebimodeling/ghgvc/blob/master/ghgvc.sh) that installs the greenhouse gas value calculator on either Ubuntu or CentOS... and may also be helpful.
 
+If you have any questions about installing BETYdb ... please [submit an issue](https://github.com/ebimodeling/ghgvc/blob/master/ghgvc.sh) or [send an email](mailto:betydb@gmail.com).
+
 ### Create an netinstall of the CentOS ISO 
 
 ### Boot from CD and Install 
