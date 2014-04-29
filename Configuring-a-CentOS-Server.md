@@ -2,6 +2,12 @@
 
 BETYdb runs on a Red Hat Enterprise Linux version 5.8 Server. To simulate this environment, we have set up a CentOS 5.8 server at pecandev.igb.illinois.edu for testing 
 
+#### Notes
+
+1. This wiki is mostly used to document the configuration of our production (ebi-forecast.igb.illinois.edu) and development (pecandev.igb.illinois.edu) servers. See the ["Installing BETY"](https://github.com/PecanProject/pecan/wiki/Installing-PEcAn#installing-bety) section of the PEcAn wiki for more generic installation instructions.
+2. Both this wiki and the PEcAn wiki include information to installing BETYdb _and_ PEcAn. If you don't plan to use PEcAn ... there is no need to install R, netCDF, Fortran, ED2, BioCro, Sipnet.  
+3. Ideally ... we would have a cross-platform script like [ghgvc.sh](https://github.com/ebimodeling/ghgvc/blob/master/ghgvc.sh) that installs the greenhouse gas value calculator on either Ubuntu or CentOS... and may also be helpful.
+
 ### Create an netinstall of the CentOS ISO 
 
 ### Boot from CD and Install 
@@ -39,7 +45,9 @@ wget http://dl.fedoraproject.org/pub/epel/5/x86_64/epel-release-5-4.noarch.rpm
 sudo rpm -Uvh epel-release-5*.rpm
 ```
 
-... move to PEcAn wiki page for build environment https://github.com/PecanProject/pecan/wiki/Development-Environment-Setup-and-VM-Creation#install-build-environment
+... move to PEcAn wiki page for build environment 
+
+https://github.com/PecanProject/pecan/wiki/Installing-PEcAn#installing-bety
 
 Remember to install R 3.0:
 ```
@@ -69,6 +77,8 @@ rm inputs.tgz
 ```
 
 ###Database Creation
+
+Note ... BETYdb now uses PostgreSQL (as well as MySQL). See the PEcAn wiki for installing the PostgreSQL version.
 
 ```
 #sets up the user for the bety database
