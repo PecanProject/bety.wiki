@@ -93,4 +93,6 @@ There are two flavors of BETY: PHP and RUBY. The PHP version allows for minimal 
 ### Databse Creation
 
 The following creates the user, database and populates the database with the latest version from Illinois.
-![alt text](figures/database.png)
+
+* MySQL: https://github.com/PecanProject/pecan/blob/master/scripts/update.mysql.sh
+* PostgreSQL: https://github.com/PecanProject/pecan/blob/master/scripts/update.psql.sh
