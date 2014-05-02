@@ -1,4 +1,6 @@
-**NOTE** This documentation is being moved to [Authorea](https://www.authorea.com/users/5574/articles/6800/)
+## **NOTE** 
+
+This documentation is being moved to [Authorea](https://www.authorea.com/users/5574/articles/6800/)
 
 
 ## Workflow for the Biofuel Ecophysiological Traits and Yields Database (BETYdb)
