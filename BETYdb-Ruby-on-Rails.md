@@ -20,6 +20,7 @@ If new code requires database migrations, then the database should be
 dumped, and then the migrations should be run:
 
 ```
+pg_dump ebi_production > [some suitable directory]/ebi_production.sql
 RAILS_ENV=production rake db:migrate
 ```
 
