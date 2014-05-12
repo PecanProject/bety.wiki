@@ -1,8 +1,8 @@
 # The Biofuel Ecophysiological Traits and Yields Database Wiki
 
 ### Entering and Retrieving Data
- * [[Data Entry Workflow | Data-Entry]]
- * [[Data Access]]
+ * [Data Entry Workflow](https://authorea.com/users/5574/articles/6800)
+ * [Data Access](https://authorea.com/users/5574/articles/7062)
 
 ### Implementation
 * [[Database Description and User's Guide | The-Biofuel-Ecophysiological-Traits-and-Yields-Database]]
