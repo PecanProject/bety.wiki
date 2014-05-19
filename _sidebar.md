@@ -11,6 +11,6 @@
 #### [[Ruby-on-Rails Application Overview | BETYdb-Ruby-on-Rails | BETYdb-Ruby-on-Rails#commenting-in-the-rails-models]]
 * [[Under construction]]
 
-#### [[Installing BETYdb (Ubuntu) | https://github.com/PecanProject/pecan/wiki/Installing-PEcAn#installing-bety]]
+#### [[Installing BETYdb | Installing-the-BetyDB-Rails-Application]]
 
 #### [[Configuring BETYdb on a RHEL / CentOS Server | Configuring-a-CentOS-Server]]
