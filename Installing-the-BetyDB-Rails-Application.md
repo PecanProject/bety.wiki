@@ -1,3 +1,6 @@
+[If you are a Pecan developer, you may want to use the notes in the [Pecan Wiki](https://github.com/PecanProject/pecan/wiki/Installing-PEcAn#installing-bety) instead of or in addition to the notes below.]
+
+
 # Prerequisites
 
 1. Git
@@ -95,4 +98,3 @@ This script assumes:
 *  you don't have a PostgreSQL database named `bety` that you want to keep (_it will erase it if it exists!_) 
 * either (a) you are working on a Mac and are authorized for password-less access to the PostgreSQL command-line tools (dropdb, createdb, psql) as yourself, or 
     (b) you are _not_ working on a Mac but you _are_ authorized to run `sudo -u postgres ...` and user postgres has password-less access to the PostgreSQL command-line tools (usually the case by default on these systems).
-
