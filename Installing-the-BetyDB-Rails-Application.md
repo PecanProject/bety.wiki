@@ -1,8 +1,11 @@
 # Prerequisites
 
-1. git
+1. Git
 2. Ruby 1.9.1 (higher version probably work as well)
-3. Apache web server (optional; developers in particular can simply use the built-in Rails server)
+3. PostgreSQL
+4. Apache web server (optional; developers in particular can simply use the built-in Rails server)
+
+In addition, the scripts below assume you have a working Bash shell.  (Windows users might be able to use Cygwin or some other some other port of Linux tools.)
 
 # Installing the Rails Application
 
@@ -79,3 +82,14 @@ EOF
 # drop out of root
 exit
 ```
+
+# Installing the Database
+
+In the `script` directory of the bety Rails installation, find and run the update.psql.sh script:
+
+```
+./update.psql.sh
+```
+
+This script assumes you don't have a PostgreSQL database named `bety` (_it will erase it if it exists!_) and that you either are working on a Mac and are authorized for password-less access to the PostgreSQL command-line tools (dropdb, createdb, psql) as yourself or that you are _not_ working on a Mac but that you _are_ authorized to run `sudo -u postgres ...` and that user postgres has password-less access to the PostgreSQL command-line tools (usually the case by default on these systems).
+
