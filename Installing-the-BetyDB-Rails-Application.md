@@ -93,7 +93,6 @@ In the `script` directory of the bety Rails installation, find and run the updat
 
 This script assumes:
 *  you don't have a PostgreSQL database named `bety` that you want to keep (_it will erase it if it exists!_) 
-* you either 
-** are working on a Mac and are authorized for password-less access to the PostgreSQL command-line tools (dropdb, createdb, psql) as yourself, or 
-** you are _not_ working on a Mac but that you _are_ authorized to run `sudo -u postgres ...` and that user postgres has password-less access to the PostgreSQL command-line tools (usually the case by default on these systems).
+* you either are working on a Mac and are authorized for password-less access to the PostgreSQL command-line tools (dropdb, createdb, psql) as yourself, or 
+    you are _not_ working on a Mac but that you _are_ authorized to run `sudo -u postgres ...` and that user postgres has password-less access to the PostgreSQL command-line tools (usually the case by default on these systems).
 
