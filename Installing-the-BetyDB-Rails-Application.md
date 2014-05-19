@@ -4,7 +4,7 @@
 # Prerequisites
 
 1. Git
-2. Ruby 1.9.1 (higher version probably work as well); if you doing Rails development or if you are using Ruby for outside of BetyDB, you may want to install RVM so that you can easily switch between Rails versions and Gem sets
+2. Ruby 1.9.1 (higher versions probably work as well); if you doing Rails development or if you are using Ruby for outside of BetyDB, you may want to install RVM so that you can easily switch between Rails versions and Gem sets
 3. PostgreSQL
 4. Apache web server (optional; developers in particular can simply use the built-in Rails server)
 
