@@ -11,7 +11,7 @@ git clone https://github.com/PecanProject/bety.git
 
 # install gems
 cd bety
-gem install bundler
+gem install bundler # not needed if you already have bundler
 bundle install
 exit
 ```
@@ -19,12 +19,13 @@ exit
 and configure BETY
 
 ```bash
-sudo -s
-cd /usr/local/bety
+INSTALLATION_DIRECTORY=/usr/local   # Rails developers in particular may want to change this.
+sudo -s     # Comment this out if you are installing under your home directory.
+cd $INSTALLATION_DIRECTORY/bety
 
 # create folders for upload folders
-mkdir paperclip/files paperclip/file_names
-chmod 777 paperclip/files paperclip/file_names
+mkdir paperclip/files paperclip/file_names   # -- do we need this?
+chmod 777 paperclip/files paperclip/file_names   # -- do we need this?
 
 # create folder for log files
 mkdir log
@@ -54,8 +55,9 @@ REST_AUTH_SITE_KEY         = 'thisisnotasecret'
 REST_AUTH_DIGEST_STRETCHES = 10
 EOF
 
+########### STOP HERE IF NOT USING APACHE ################
 # configure apache
-ln -s /usr/local/bety/public /var/www/bety
+ln -s $INSTALLATION_DIRECTORY/bety/public /var/www/bety
 
 cat > /etc/apache2/conf.d/bety << EOF
 PassengerRuby /usr/bin/ruby1.9.1
