@@ -1,6 +1,10 @@
-The RUBY version requires a few extra packages to be installed first.
+# Prerequisites
 
-Next we install the web app.
+1. git
+2. Ruby 1.9.1 (higher version probably work as well)
+3. Apache web server (optional; developers in particular can simply use the built-in Rails server)
+
+# Installing the Rails Application
 
 ```bash
 sudo -s
