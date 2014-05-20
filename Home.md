@@ -12,5 +12,5 @@
 
 * [[Ruby-on-Rails Application Overview | BETYdb-Ruby-on-Rails]]
 * [Database Constraints](https://authorea.com/users/5574/articles/6719/)
-* [Installing BETYdb (Ubuntu)](https://github.com/PecanProject/pecan/wiki/Installing-PEcAn#installing-bety)
+* [Installing BETYdb](Installing-the-BetyDB-Rails-Application)
 * [Configuring BETYdb on a RHEL / CentOS Server](https://github.com/PecanProject/bety/wiki/Configuring-a-CentOS-Server)
