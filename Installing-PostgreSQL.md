@@ -12,8 +12,7 @@ cd /etc/postgresql/9.3/main
 cp pg_hba.conf pg_hba.conf-original # optional convenience if you want to start over from scratch
 emacs pg_hba.conf # use your favorite editor
 ```
-
-        In this file, you will see a line like this
+In this file, you will see a line like this
 `local       all       all      peer`
 Assuming this is a fresh install of PostgreSQL, you can give password access to user bety by adding the line
 `local       bety      bety     md5`
