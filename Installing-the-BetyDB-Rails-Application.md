@@ -18,7 +18,8 @@ sudo -s
 # install bety
 cd /usr/local
 
-# Developers who will be submitting Git pull requests should make a fork of bety.git on GitHub and then replace the URL below with the address of their own copy:
+# Developers who will be submitting Git pull requests should make a fork of bety.git on GitHub and then
+# replace the URL below with the address of their own copy:
 git clone https://github.com/PecanProject/bety.git
 
 # install gems
@@ -31,7 +32,7 @@ exit
 and configure BETY
 
 ```bash
-INSTALLATION_DIRECTORY=/usr/local   # Rails developers in particular may want to change this.
+INSTALLATION_DIRECTORY=/usr/local # Rails developers in particular may want to change this.
 sudo -s     # Comment this out if you are installing under your home directory.
 cd $INSTALLATION_DIRECTORY/bety
 
