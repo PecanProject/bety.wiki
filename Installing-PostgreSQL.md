@@ -4,7 +4,7 @@ These instructions are for installation on Ubuntu.  For other Linux-like systems
 
 1. Run `sudo apt-get install postgresql`.
 2. Create user bety:  Run `sudo -u postgres createuser -P bety`.  Type `bety` when prompted for a password.  This is the default user the the BetyDB Rails application connects to the database as.
-3. If you wish to administer the database without switching to user postgres (so that you don't have to prefix all your commands with `sudo -u postgres`) add yourself as a superuser: `sudo -u postgres createuser -s <your_ubuntu_login_name>`.  This will allow you to run all PostgreSQL commands as yourself without a password.
+3. [Optional:] If you wish to administer the database without switching to user postgres (so that you don't have to prefix all your commands with `sudo -u postgres`) add yourself as a superuser: `sudo -u postgres createuser -s <your_ubuntu_login_name>`.  This will allow you to run all PostgreSQL commands as yourself without a password.
 4. Edit the pg_hba.conf file to allow bety to log in using a password.  On ubuntu, this file is most likely located at `/etc/postgresql/9.3/main/pg_hba.conf` (assuming you are using version 9.3).  In detail:
 ```
 sudo su # this allows accessing and editing the conf file
