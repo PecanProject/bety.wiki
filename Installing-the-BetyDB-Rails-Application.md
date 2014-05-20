@@ -17,6 +17,8 @@ sudo -s
 
 # install bety
 cd /usr/local
+
+# Developers who will be submitting Git pull requests should make a fork of bety.git on GitHub and then replace the URL below with the address of their own copy:
 git clone https://github.com/PecanProject/bety.git
 
 # install gems
