@@ -1,4 +1,4 @@
-# Instructions for Installing PostgreSQL
+# Instructions for Installing and Configuring PostgreSQL
 
 These instructions are for installation on Ubuntu.  For other Linux-like systems, the steps are similar.  Mainly the file locations and the installation command (`apt-get` here) will be different.
 
