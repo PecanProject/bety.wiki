@@ -10,7 +10,7 @@ These instructions are for installation on Ubuntu.  For other Linux-like systems
     ```
 sudo su # this allows accessing and editing the conf file
 cd /etc/postgresql/9.3/main
-cp pg_hba.conf pg_hba.conf-original # optional convenience if you want to start over from scratch
+cp pg_hba.conf pg_hba.conf-original # optional convenience if you need to start over
 emacs pg_hba.conf # use your favorite editor
 ```
 In this file, you will see a line like this
