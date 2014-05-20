@@ -1,4 +1,6 @@
-# Instructions for Installing PostgreSQL on Ubuntu
+# Instructions for Installing PostgreSQL
+
+These instructions are for installation on Ubuntu.  For other Linux-like systems, the step are similar.  Mainly the file locations and the installation command (`apt-get` here) will be different.
 
 1. Run `sudo apt-get install postgresql`.
 2. Create user bety:  Run `sudo -u postgres createuser -P bety`.  Type `bety` when prompted for a password.  This is the default user the the BetyDB Rails application connects to the database as.
