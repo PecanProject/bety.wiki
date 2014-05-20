@@ -5,7 +5,7 @@
 
 1. Git
 2. Ruby 1.9.1 (higher versions probably work as well); if you doing Rails development or if you are using Ruby for outside of BetyDB, you may want to install RVM so that you can easily switch between Rails versions and Gem sets
-3. PostgreSQL
+3. PostgreSQL (see [Installing and Configuring PostgreSQL](Installing-PostgreSQL) for information on installing and configuring PostgreSQL)
 4. Apache web server (optional; developers in particular can simply use the built-in Rails server)
 
 In addition, the scripts below assume you have a working Bash shell.  (Windows users might be able to use Cygwin or some other some other port of Linux tools.)
