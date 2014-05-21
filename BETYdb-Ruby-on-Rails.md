@@ -16,7 +16,7 @@ touch tmp/restart.txt
 
 [to-do: Add some protocols having to do with versioning and tagging of deployed versions]
 
-[to-do: protocol for pull requests, testing etc. ]
+[to-do: protocol for pull requests, testing etc. #48]
 
 If new code requires database migrations, then the database should be
 dumped, and then the migrations should be run:
