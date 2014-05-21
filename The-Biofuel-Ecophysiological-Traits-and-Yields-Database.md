@@ -1,37 +1,14 @@
 # Database Description and User's Guide 
-## Version 1.0
 
-## David LeBauer, Dan Wang, Patrick Mulrooney, Mike Dietze
+This wiki describes the purpose, design, and use of the Biofuel
+Ecophysiological Traits and Yields database (BETYdb). BETYdb is a
+database of plant trait and yield data that supports research,
+forecasting, and decision making associated with the development and
+production of cellulosic biofuel crops. While the content of BETYdb is
+agronomic, the structure of the database itself is general and can
+therefore be used more generally for ecosystem studies.
 
-*Please cite this document regarding the implementation and structure of
-BETY:*
-
-   David LeBauer, Dan Wang, Patrick Mulrooney, Mike Dietze. 2011. The
-Biofuel Ecopysiological Traits and Yields Database: Database Description
-and User’s Guide, Version 1.0
-
-*Please cite the use of data contained in BETY:*
-
-   David LeBauer, Dan Wang, and Michael Dietze, 2010. Biofuel
-Ecophysiological Traits and Yields Database Version 1.0. Energy
-Biosciences Institute, Urbana, IL.
-`http://ebi-forecast.igb.uiuc.edu/bety`
-
-## 1. Quick Start
-
-Open web interface:   [ebi-forecast.igb.uiuc.edu/bety/](http://ebi-forecast.igb.uiuc.edu/bety/)
-
-Download data: [Section 4.3] (#Section 4.3)
-
-Enter data: see the [Data Entry Workflow](https://netfiles.uiuc.edu/dlebauer/www/dbdocumentation_data_entry.pdf).
-
-Read about table contents: see [Table 2] (#Table 2) and [Section 5] (#Section 5).
-
-View summary of core tables and relationships : [Figure 1] (#Figure 1)
-
-View comprehensive schema: [Figure 3] (#Figure 3)
-
-## 2. Background
+## Objectives
 
 A major motivation of the biofuel industry is to reduce greenhouse gas
 emissions by providing ecologically and economically sustainable sources
@@ -42,28 +19,6 @@ and to present ecosystem scale re-analysis and forecasts that can
 support the agronomic, ecological, policy, and economic aspects of the
 biofuel industry. This database will facilitate the scientific advances
 and assessments that this transition will require.
-
-## 3. Introduction
-
-
-This document describes the purpose, design, and use of the Biofuel
-Ecophysiological Traits and Yields database (BETYdb). BETYdb is a
-database of plant trait and yield data that supports research,
-forecasting, and decision making associated with the development and
-production of cellulosic biofuel crops. While the content of BETYdb is
-agronomic, the structure of the database itself is general and can
-therefore be used more generally for ecosystem studies.
-
-BETY-db can be accessed online at
-[ebi-forecast.igb.uiuc.edu/bety/](http://ebi-forecast.igb.uiuc.edu/bety/).
-For developers interested in the database description in SQL syntax,
-e.g. to explore, create, and modify its structure, the
-[betydb\_schema](https://github.com/dlebauer/BETYdb/raw/master/betydb_schema.sql)
-is available. or further information about the procedures that are used
-to enter data into the database, see the accompanying [Data Entry
-Workflow](https://netfiles.uiuc.edu/dlebauer/www/dbdocumentation_data_entry.pdf).
-
-### 3.1 Objectives
 
 
 The objectives of this database are to allow other users access data
@@ -103,7 +58,7 @@ Published data and analyses will be provided to other scientists and the
 public in an easy to understand, interactive web front end to the
 database.
 
-## 4. Scope
+## Scope
 
 
 The database contains trait, yield, and ecosystem service data. Because
@@ -129,8 +84,7 @@ new plant species as potenial biofuel crops. Ecosystem service data
 reflect ecosystem-level observations, and these data are included in the
 traits table.
 
-### 4.1 Data Content
-
+## Content
 
 BETYdb includes data obtained through extensive literature review of
 target species in addition to data collected from the Energy Farm at the
@@ -160,7 +114,7 @@ from a species in an experimental low-input, high diversity prairie.
 ![Alt text] (figures/ug figure 1.png "Figure 1")  
 **Figure 1**: Abbreviated schema for BETYdb 
 
-### 4.2 Design
+## Design
 
 
 BETYdb is a relational database that comprehensively documents available
@@ -172,77 +126,11 @@ have created a web-portal that targets a larger range of end users,
 including scientists, agronimists, foresters, and those in the biofuel
 industry.
 
-
-<a id="Section 4.3"></a>  
-### 4.3 Data Access
-
-Data is made available for analysis after it is submitted
-and reviewed by a database admistrator. These data are suitable for
-basic scientific research and modeling. All reviewed data are made
-publicly available after publication to users of BETY-db who are
-conducting primary research. Access to these raw data is provided to
-users based on affiliation and contribution of data.
-
-#### URL-based Queries
-
-##### Easy CSV downloads
-
-Data can be downloaded as a `.csv=` file, and data from previously
-published syntheses can be downloaded without login. For example, to
-download all of the Switchgrass (*Panicum virgatum* L.) yield data,
-
-1.  Open the BETY homepage [www.betydb.org](https://www.bety.org/)
-2.  Select [Species](https://www.betydb.org/maps/species_details) under BETYdb
-3.  Select [Yields](https://www.betydb.org/maps/yields?species=938) under BETYdb
-4.  To download all records as a comma-delimited (`.csv`) file, scroll down and select the link
-    <http://ebi-forecast.igb.uiuc.edu/bety/maps/yields?format=csv\&species=938> *(In CSV Format)
-
-#### JSON, CSV, and XML API 
-
-The format of your request will need to be:
-
-BetyDB has the ability to return any object in these three formats. All
-the tables in BetyDB are RESTful, which allows you to GET, POST, PUT, or
-DELETE them without interacting with the web interface. Here are some
-examples:
-
-1. https://www.betydb.org/citations.json 
-    Return all citations in json format (replace json with xml or csv for those formats)
-2. https://www.betydb.org/citations.json?journal=Agronomy%20Journal 
-    Return all citations with the field journal equal to ‘Agronomy Journal’ 
-3.  https://www.betydb.org/citations.json?journal=Agronomy%20Journal&author=Adler 
-    Return all citations with the field journal equal to ‘Agronomy Journal’ and author equal to ‘Adler’ (sorry no ability to combine with ‘or’ yet) 
-4.  https://www.betydb.org/citations.json?include[]=sites 
-    Return all citations with their associated sites (you use the singular version of the associated tables name - site - when the relationship is many to one, and the plural when many to many; hint: if the id of the table you are attempting to include is in the record - relatedtable_id - then it is the singular version. 
-5.  https://www.betydb.org/citations.json?include[]=sites&include[]=yields 
-    Return all citations with their associated sites and yields (working on ability to nest this deeper)
-6.  https://www.betydb.org/citations.json?journal=Agronomy%20Journal&author=Adler&include[]=sites&include[]=yields 
-    Return all citations with the field journal equal to ‘Agronomy Journal’ and author equal to ‘Adler’ with their associated sites and yields.
-7.  https://www.betydb.org/citations/1.json 
-    Return citation 1 in json format, can also be achieved by adding ’?id=1’ to line 1
-8.  https://www.betydb.org/citations/1.json?include[]=sites 
-    Return citation 1 in json format with it’s associated sites
-9.  https://www.betydb.org/citations/1.json?include[]=sites&include[]=yields 
-    Return citation 1 in json format with it’s associated sites and yields
-
-#### API keys
-
-Using an API key allows access to data without having to enter a login. To use an API key, simply append @?key=<your_api_key>@ to the end of the URL. Each user must obtain a unique API key. 
-
-### Web Interface
-
-The web interface to BETYdb provides an interactive portal in which
-available data can be visualized, accessed, and entered [Figure 2](#Figure 2).
-
-<a id="Figure 2"></a>  
-![Alt text] (figures/ug figure 2.png "Figure 2")   
-**Figure 2**: The BETYdb web interface homepage
-
-### Data Entry
+## Data Entry
 
 
 The [Data Entry
-Workflow](http://dl.dropbox.com/u/18092793/dbdocumentation_data_entry.pdf)
+Workflow](https://authorea.com/users/5574/articles/6800/_show_article)
 provides a complete description of the data entry process. BETY’s web
 interface has been developed to facilitate accurate and efficient data
 entry. This interface provides logical workflow to guide the user
@@ -250,11 +138,9 @@ through comprehensively documenting data along with species, site
 information, and experimental methods. This workflow is outlined in the
 BETYdb Data Entry. Data entry requires a login with `Create`
 permissions, this can be obtained by contacting [David
-LeBauer](mailto:dlebauer@illinois.edu) or [Mike
-Dietze](mailto:mdietze@illinois.edu).
+LeBauer](mailto:dlebauer@illinois.edu).
 
-<a id="Section 5"></a> 
-## 5. Tables
+## Tables
 
 
 The database is designed as a relationship database management system
@@ -271,7 +157,7 @@ description of the contents of each table is provided below.
 ![Alt text] (figures/ug table 2.png "Table 2") 
 
 
-### 5.1 Table and field naming conventions
+## Table and field naming conventions
 
 
 Each table is given a name that describes the information that it
@@ -299,7 +185,7 @@ many to many (m:n) relationships, to the auxillary table with `column`
 adjacent to another column with which the m:n relationship is simplified
 into 1:m and 1:n relationships.
 
-### 5.2 Data Tables
+### Data Tables
 
 The two data tables, **traits** and **yields**, contain the primary data
 of interest; all of the other tables provide information associated with
@@ -323,7 +209,7 @@ of a crop over the course of the growing season. Managements associated
 with Yields can be used to determine the age of a crop, the
 fertilization history, harvest history, and other useful information.
 
-### 5.3 Auxillary Tables
+### Auxillary Tables
 
 
 #### sites
@@ -434,7 +320,7 @@ in the traits, covariates, and priors tables ([Table 19](#Table 19)). Each varia
 The `description` field provides additional information or context about
 the variable.
 
-### 5.4 Lookup Tables
+### Lookup Tables
 
 
 Lookup tables are required when each record on one table can be related
@@ -473,8 +359,7 @@ multiple pfts.
 The **pfts\_species** table allows a many to many relationship between
 the **pfts** and **species** tables ([Table 12](#Table 12)).
 
-## 6. Acknowlegments
-
+## Acknowlegments
 
 BETY-db is a product of the Energy Biosciences Institute at the
 University of Illinois at Urbana-Champaign. Funding for this research
@@ -483,10 +368,10 @@ Biosciences institute. We gratefully acknowledge the great effort of
 other researchers who generously made their own data available for
 further study.
 
-## 7. Appendix
+## Appendix
 
 
-### 7.1 Full Schema: Enhanced Entity-Relationship Model
+### Full Schema: Enhanced Entity-Relationship Model
 
 [Figure 3](#Figure 3) provides a visualization of the complete schema, including
 interrelationships among tables, of the biofuel database.
@@ -503,12 +388,11 @@ interrelationships among tables, of the biofuel database.
 ![Alt text] (figures/models_brief_small.png "figure 3.1")   
 **Figure 3**: View of Database from perspective of Ruby
 
-### 7.2 Software
+### Software
 
 
-The BETY-db has beeen developed in MySQL using Ruby on Rails and is
-hosted on a RedHat Linux Server (ebi-forecast.igb.uiuc.edu). BETY-db is
-a relational database designed in a generic way to facilitate easy
+The BETY-db was originally developed in MySQL and later converted to PostgreSQL using Ruby on Rails and is hosted on a RedHat Linux Server (ebi-forecast.igb.uiuc.edu). 
+BETY-db is a relational database designed in a generic way to facilitate easy
 implementation of additional traits and parameters.
 
 ## 8 Software 
