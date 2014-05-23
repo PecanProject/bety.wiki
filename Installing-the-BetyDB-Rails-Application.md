@@ -1,4 +1,4 @@
-[If you are a Pecan developer, you may want to use the notes in the [Pecan Wiki](https://github.com/PecanProject/pecan/wiki/Installing-PEcAn#installing-bety) instead of or in addition to the notes below.]
+[Note: This guide is aimed at Rails developers and testers.  If you are a Pecan developer, you may want to use the notes in the [Pecan Wiki](https://github.com/PecanProject/pecan/wiki/Installing-PEcAn#installing-bety) instead of or in addition to the notes below.]
 
 
 # Prerequisites
@@ -13,10 +13,12 @@ In addition, the scripts below assume you have a working Bash shell.  (Windows u
 # Installing the Rails Application
 
 ```bash
-sudo -s
+
+# This can be any place you have write permissions for, probably something under your home directory:
+INSTALLATION_DIRECTORY=~/projects
 
 # install bety
-cd /usr/local
+cd $INSTALLATION_DIRECTORY
 
 # Developers who will be submitting Git pull requests should make a fork of bety.git on GitHub and then
 # replace the URL below with the address of their own copy:
@@ -32,27 +34,11 @@ exit
 and configure BETY
 
 ```bash
-INSTALLATION_DIRECTORY=/usr/local # Rails developers in particular may want to change this.
-sudo -s     # Comment this out if you are installing under your home directory.
 cd $INSTALLATION_DIRECTORY/bety
-
-# create folders for upload folders
-mkdir paperclip/files paperclip/file_names   # -- do we need this?
-chmod 777 paperclip/files paperclip/file_names   # -- do we need this?
-
-# create folder for log files
-mkdir log
-touch log/production.log
-chmod 0666 log/production.log
-
-# fix configuration for vm
-cp config/additional_environment_vm.rb config/additional_environment.rb
-chmod go+w /usr/local/bety/public/javascripts/cache/
 
 # setup bety database configuration
 cat > config/database.yml << EOF
 production:
-#  adapter: mysql2
   adapter: postgresql
   encoding: utf-8
   reconnect: false
@@ -67,26 +53,6 @@ cat > config/initializers/site_keys.rb << EOF
 REST_AUTH_SITE_KEY         = 'thisisnotasecret'
 REST_AUTH_DIGEST_STRETCHES = 10
 EOF
-
-########### STOP HERE IF NOT USING APACHE ################
-# configure apache
-ln -s $INSTALLATION_DIRECTORY/bety/public /var/www/bety
-
-cat > /etc/apache2/conf.d/bety << EOF
-PassengerRuby /usr/bin/ruby1.9.1
-RailsEnv production
-RailsBaseURI /bety
-<Directory /var/www/bety>
-   Options FollowSymLinks
-   AllowOverride None
-   Order allow,deny
-   Allow from all
-</Directory>
-EOF
-/etc/init.d/apache2 restart
-
-# drop out of root
-exit
 ```
 
 # Installing the Database
