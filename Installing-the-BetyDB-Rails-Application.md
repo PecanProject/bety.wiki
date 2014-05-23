@@ -12,6 +12,8 @@ In addition, the scripts below assume you have a working Bash shell.  (Windows u
 
 # Installing the Rails Application
 
+Run these commands to get the Rails code and the Ruby Gems that it uses:
+
 ```bash
 
 # This can be any place you have write permissions for, probably something under your home directory:
@@ -31,7 +33,7 @@ bundle install
 exit
 ```
 
-and configure BETY
+The configure BETY using the following commands:
 
 ```bash
 cd $INSTALLATION_DIRECTORY/bety
@@ -67,3 +69,11 @@ This script assumes:
 *  you don't have a PostgreSQL database named `bety` that you want to keep (_it will erase it if it exists!_) 
 * either (a) you are working on a Mac and are authorized for password-less access to the PostgreSQL command-line tools (dropdb, createdb, psql) as yourself, or 
     (b) you are _not_ working on a Mac but you _are_ authorized to run `sudo -u postgres ...` and user postgres has password-less access to the PostgreSQL command-line tools (usually the case by default on these systems).
+
+# Starting the BetyDB Rails Web Application
+
+1. cd to the bety directory, the directory you cloned the Rails code to.
+1. Run `rails s`.
+1. You should now be able to visit the web application at http://localhost:3000.
+1. To log in, use `Login: carya`, `Password: illinois`
+
