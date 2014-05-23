@@ -2,6 +2,7 @@
 
 ## Preparing the test database.
 
+1. Create the test database (if it doesn't yet exist): `createdb -O bety test`
 1. Go to the root directory of the copy of the bety rails app you are testing.
 1. Ensure Rails has a test database configuration: open the file `config/database.yml`.  It should have a section the looks something like
 
@@ -16,9 +17,19 @@
       password: bety
     ```
 If it doesn't, you can copy the section for `development` and then change the heading and the database specification to `test`.
-1. Ensure the database listed as the test database exists.  If you need to create it, in PostgreSQL, you can use the `createdb` command.  For example, if the test block of database.yml lists "bety" as the username and "test" as the database, use the command `createdb -O bety test` to create a database named "test" owned by user "bety".  (Or use `sudo -u postgres createdb -O bety bety` if you yourself don't have the needed permissions to create new databases.)  In MySQL, start the mysql client as user "bety" and run the command `CREATE DATABASE test;`.
-1. `rake db:test:clone` will clone the current environment's database schema into the test database, purging any data and schema that were already there so that you can start fresh. (The tables will all be empty.)  This step assumes the current environment (which is most likely "development") has its database already set up with the correct database schema.  [NOTE: I found that I ran into permissions problems when attempting this step.  To get around this, I started psql as a superuser and then ran "ALTER USER bety WITH SUPERUSER;" to make user bety a superuser as well.  This shouldn't be a security worry if you are just running tests on your own copy of BetyDB, although probably lesser permissions could be granted which would fix the problem.  You may have to re-create the test database (previous step) after a failed clone attempt.]
-1. `rake db:fixtures:load RAILS_ENV=test` will load the data in the fixtures.  These are YAML files under `test/fixtures`.
+1. Clone the current environment's database schema into the test database
+
+    ```
+    rake db:test:clone
+    ```
+This will purge any data and schema that were already there, recreating the database with new, empty tables.  * Note: this step assumes the current environment (probably "development") has its database already set up with the correct database schema.  
+* Note: I found that I ran into permissions problems when attempting this step.  To get around this, I started psql as a superuser and then ran "ALTER USER bety WITH SUPERUSER;" to make user `bety` a superuser as well.  This shouldn't be a security worry if you are just running tests on your own copy of BetyDB.  You may have to re-create the test database (previous step) after a failed clone attempt.]
+1. Populate the database from the fixtures:
+
+    ```
+    rake db:fixtures:load RAILS_ENV=test
+    ```
+(The fixtures are YAML files under `test/fixtures`.)
 
 
 ## Running the tests
