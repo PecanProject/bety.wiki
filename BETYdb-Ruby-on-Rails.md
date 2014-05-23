@@ -81,6 +81,8 @@ https://github.com/PecanProject/bety/commit/7b7d56fdf4c577fa14d65fcf81c677f5a4bf
 
 ## Testing
 
+**Note: These are instructions for testing using MySQL!  BetyDB now uses PostgreSQL.  Use the intructions for testing using PostgreSQL on the [[Testing|Testing]] page!**
+
 As of commit 92ec3eed Our application has a quick and easy way to setup a test environment.
 
 1. Create a test database, and have the login credentials for that database in /config/database.yml
