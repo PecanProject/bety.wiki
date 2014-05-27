@@ -40,7 +40,7 @@ cd $INSTALLATION_DIRECTORY/bety
 
 # setup bety database configuration
 cat > config/database.yml << EOF
-production:
+development:
   adapter: postgresql
   encoding: utf-8
   reconnect: false
