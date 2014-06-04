@@ -2,9 +2,28 @@
 
 ## Deploying a new version:
 
-1. test on `pecandev.igb.illinois.edu:/usr/local/ebi`
-2. test on `ebi-forecast.igb.illinois.edu:/usr/local/beta`
-3. deploy on `ebi-forecast.igb.illinois.edu:/usr/local/ebi`
+[to-do: Add some protocols having to do with versioning and tagging of deployed versions]
+
+At the end of each sprint (or set of sprints, when ready to deploy a new version), the version should be tagged. The 
+
+### During Sprint
+
+1. Merge pull requests as necessary (in order to avoid conflicts, ) 
+1. Create a [pre-release](https://github.com/PecanProject/bety/releases/new). This should include a list of key expected features to be implemented during the sprint.
+
+### Before Sprint Review
+
+1. Merge any remaining pull requests into master
+1. deploy and test on `pecandev.igb.illinois.edu:/usr/local/ebi`
+2. deploy and test on `ebi-forecast.igb.illinois.edu:/usr/local/beta` (for sprint-review demo)
+
+### After Sprint Review
+
+1. deploy and test on `ebi-forecast.igb.illinois.edu:/usr/local/ebi`
+2. revise pre-release based on features implemented during sprint
+3. publish release
+
+## Deploying and Testing
 
 ```{bash}
 cd /usr/local/ebi # or /usr/local/beta if deploying to beta
@@ -13,8 +32,6 @@ git pull
 # possibly run migrations--see below
 touch tmp/restart.txt
 ```
-
-[to-do: Add some protocols having to do with versioning and tagging of deployed versions]
 
 [to-do: protocol for pull requests, testing etc. #48]
 
