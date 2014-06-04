@@ -11,7 +11,7 @@ At the end of each sprint (or set of sprints, when ready to deploy a new version
 ### Protocol for defining and releasing versions
 
 * **During Sprint**
- 1. Merge pull requests as necessary (in order to avoid conflicts, ) 
+ 1. Merge pull requests as necessary (in order to avoid conflicts, within one working day) 
  1. Create a [pre-release](https://github.com/PecanProject/bety/releases/new). This should include a list of key expected features to be implemented during the sprint.
 * **Before Sprint Review**
  1. Merge any remaining pull requests into master
