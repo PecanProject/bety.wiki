@@ -13,14 +13,15 @@ At the end of each sprint (or set of sprints, when ready to deploy a new version
 * **During Sprint**
  1. Merge pull requests as necessary (in order to avoid conflicts, within one working day) 
  1. Create a [pre-release](https://github.com/PecanProject/bety/releases/new). This should include a list of key expected features to be implemented during the sprint.
+ 1. deploy any critical bug fixes as needed, updating previous release (as an independent tagged branch)
 * **Before Sprint Review**
  1. Merge any remaining pull requests into master
  1. deploy and test (see below) on `pecandev.igb.illinois.edu:/usr/local/ebi`
  2. deploy and test on `ebi-forecast.igb.illinois.edu:/usr/local/beta` (for sprint-review demo)
 * **After Sprint Review**
- 1. deploy and test on `ebi-forecast.igb.illinois.edu:/usr/local/ebi`
  2. revise pre-release based on features implemented during sprint
  3. publish release
+ 1. deploy and test on `ebi-forecast.igb.illinois.edu:/usr/local/ebi`
 
 ## Deploying and Testing
 
