@@ -10,8 +10,8 @@ Any changes to existing records should be done on the server that owns that
 |---|---|---|---|
 | University of Illinois|ebi-forecast.igb.illinois.edu| betydb.org| 1-1,000,000,000|
 | Boston University| | |1,000,000,001-2,000,000,000|
-| Brookhaven National Lab| | |  2,000,000,001-3,000,000,000|
-| <!--Purdue-->| | |3,000,000,001-4,000,000,000|
+| Brookhaven National Lab|  | |  2,000,000,001-3,000,000,000|
+| Purdue| | |3,000,000,001-4,000,000,000|
 | Virtual Machine|localhost|  localhost:6480/bety|99,000,000,000-a zillion|
 
 ## How it works
@@ -32,3 +32,9 @@ Output:
 * each table exported as a csv file, and tar-zipped. (psql function '\copy')
 
 ### Tests
+
+## Remaining concerns
+
+* to get latest data, have to query each server (or can get full dump from one server, but this is as out of date as the last sync)
+* to edit data from records owned by another server, must edit on that server (or risk loosing this on next update)
+* only MsSQL has properly syncing across master databases (others have master and slave, but only write to master, slaves are read-only).
