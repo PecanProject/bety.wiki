@@ -28,7 +28,7 @@ At the end of each sprint (or set of sprints, when ready to deploy a new version
 
 ### Versions
 
-See semantic versioning
+Loosely following [semantic versioning](http://semver.org/).
 
 * any tag means that it has been tested and deployed
 * for example:
