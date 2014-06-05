@@ -26,6 +26,15 @@ At the end of each sprint (or set of sprints, when ready to deploy a new version
  3. publish release
  1. deploy and test on `ebi-forecast.igb.illinois.edu:/usr/local/ebi`
 
+### Versions
+
+See semantic versioning
+
+* any tag means that it has been tested and deployed
+* for example:
+ * 2.0 has new user interface
+ * 2.1 psql
+
 ## Deploying and Testing
 
 Testing on localhost should be done before submitting a pull request and at the time of accepting a pull request.
