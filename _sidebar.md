@@ -15,3 +15,5 @@
 * [Installing and Configuring PostgreSQL](Installing-Postgresql)
 
 #### [[Configuring BETYdb on a RHEL / CentOS Server | Configuring-a-CentOS-Server]]
+
+#### [[Running automated tests | Testing]]
