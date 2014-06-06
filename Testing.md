@@ -20,9 +20,9 @@ If it doesn't, you can copy the section for `development` and then change the he
 1. Clone the current environment's database schema into the test database
 
     ```
-    rake db:test:clone
+    rake db:test:clone_structure
     ```
-This will purge any data and schema that were already there, recreating the database with new, empty tables.  * Note: this step assumes the current environment (probably "development") has its database already set up with the correct database schema.  
+This will purge any data and schema that were already in the test database, generate a new db/development_structure.sql, and then use this to recreate the test database with new, empty tables.  *Note: this step assumes the current environment (probably "development") has its database already set up with the correct database schema. *Note: By _test_ database, I mean the database that is configured as the database to be used by the `test` environment.  This is set in your config/database.yml file.  The _test_ database may or may not be named `test`.
 * Note: I found that I ran into permissions problems when attempting this step.  To get around this, I started psql as a superuser and then ran "ALTER USER bety WITH SUPERUSER;" to make user `bety` a superuser as well.  This shouldn't be a security worry if you are just running tests on your own copy of BetyDB.  You may have to re-create the test database (previous step) after a failed clone attempt.]
 1. Populate the database from the fixtures:
 
