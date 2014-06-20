@@ -97,7 +97,7 @@ RAILS_ENV=production rake db:migrate
 An up-to-date copy of db/production_structure.sql should be generated and checked in:
 
 ```
-rake db:structure:dump RAILS_ENV=production
+RAILS_ENV=production rake db:structure:dump
 git add db/production_structure.sql
 git commit
 git push
