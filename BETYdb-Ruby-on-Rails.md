@@ -65,6 +65,16 @@ bundle install
 # possibly run migrations--see below
 touch tmp/restart.txt
 ```
+[Note: If the installation of the capybara-webkit gem fails and you can't or don't wish to install it, you can run bundle install with the `--without` option:
+```
+bundle install --without test_js
+```
+This is a "remembered" option, so that if you run just `bundle install` after that, it won't even try to install capybara-webkit (which is in the "test_js" section of the Gemfile).  If you subsequently _want_ to install capybara-webkit, run
+```
+bundle config --delete without
+```
+to undo the "without" option.]
+
 
 At this point, the site can be tested, both through the browser and by running the [[automated tests | Testing]].  [To do: write hints for running automated tests on production servers]
 
