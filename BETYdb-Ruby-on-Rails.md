@@ -65,6 +65,9 @@ bundle install
 # possibly run migrations--see below
 touch tmp/restart.txt
 ```
+
+At this point, the site can be tested, both through the browser and by running the [[automated tests | Testing]].  [To do: write hints for running automated tests on production servers]
+
 [to-do: protocol for pull requests, testing etc. #48]
 
 If new code requires database migrations, then the database should be
