@@ -37,9 +37,9 @@ At the end of each sprint (or set of sprints, when ready to deploy a new version
   1. Deploy and test the latest master version on `ebi-forecast.igb.illinois.edu:/usr/local/ebi`
   3. Tag the published release.
 
-### Versions
+### Version Numbering
 
-Loosely following [semantic versioning](http://semver.org/).
+We loosely follow [semantic versioning](http://semver.org/).
 
 * Any tag of the form betydb\_x.x or betydb\_x.x.x refers to a version that has been tested and deployed.
 * Changes in the first or second digit of the version number mark some
