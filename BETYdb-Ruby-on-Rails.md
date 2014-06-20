@@ -62,6 +62,10 @@ git pull
 bundle check
 # if the the bundle needs to be updated, run this:
 bundle install
+# look at the migrations directory and note the date of the last migration:
+ls db/migrate
+# check the version of the database to see if any migrations will need to be applied
+RAILS_ENV=production rake db:version
 # possibly run migrations--see below
 touch tmp/restart.txt
 ```
@@ -87,6 +91,8 @@ dumped, and then the migrations should be run:
 pg_dump ebi_production > [some suitable directory]/ebi_production.sql
 RAILS_ENV=production rake db:migrate
 ```
+
+**It is especially important to dump the database if any of the pending migrations will delete data!**
 
 An up-to-date copy of db/production_structure.sql should be generated and checked in:
 
