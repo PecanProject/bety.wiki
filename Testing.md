@@ -15,6 +15,19 @@
       pool: 5
       username: bety
       password: bety
+
+    # Optional: If you are able to install the capybara-webkit gem, 
+    #           set up a test environment that will also run 
+    #           JavaScript tests that rely on it:
+    test_js:
+      adapter: postgresql
+      encoding: unicode
+      reconnect: false
+      database: test
+      pool: 5
+      username: bety
+      password: bety
+
     ```
 If it doesn't, you can copy the section for `development` and then change the heading and the database specification to `test`.
 1. Clone the current environment's database schema into the test database
