@@ -49,6 +49,7 @@ This will purge any data and schema that were already in the test database, gene
 ## Running the tests
 
 * The simplest way to run the tests is to simply run `rspec` from the root directory of the copy of the bety rails app you are testing. This will run all the tests under the "spec" directory.
+* Note: In order to successfully run JavaScript-based tests that require capybara-webkit, you will have to use the "test_db" environment: `RAILS_ENV=test_js rspec`
 * To run a specific file of tests, run `rspec path/to/testfile`.
 * You can run a specific test in a file by appending a line number: `rspec path/to/testfile:line_number_of_first_line_of_test`.  This command will appear under the "Failed examples" section of a test run (assuming the test failed); for example `rspec ./spec/features/management_integration_spec.rb:48`
 * Some useful options to rspec are: 
