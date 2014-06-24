@@ -32,8 +32,17 @@ gem install bundler # not needed if you already have bundler
 bundle install
 exit
 ```
+[Note: If the installation of the capybara-webkit gem fails and you can't or don't wish to install it, you can run bundle install with the `--without` option:
+```
+bundle install --without test_js
+```
+This is a "remembered" option, so that if you run just `bundle install` after that, it won't even try to install capybara-webkit (which is in the "test_js" section of the Gemfile).  If you subsequently _want_ to install capybara-webkit, run
+```
+bundle config --delete without
+```
+to undo the "without" option.]
 
-The configure BETY using the following commands:
+Then configure BETY using the following commands:
 
 ```bash
 cd $INSTALLATION_DIRECTORY/bety
