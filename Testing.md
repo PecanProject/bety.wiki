@@ -29,7 +29,7 @@
       password: bety
 
     ```
-If it doesn't, you can copy the section for `development` and then change the heading and the database specification to `test`.  (Do a second copy if you want to set up the test_js environment needed for
+If it doesn't, you can copy the section for `development` and then change the heading and the database specification to `test`.  (Do a second copy with heading `test_js` and database `test` if you want to set up the test_js environment needed for
 JavaScript-related tests.)
 1. Clone the current environment's database schema into the test database
 
