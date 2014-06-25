@@ -31,12 +31,23 @@
     ```
 If it doesn't, you can copy the section for `development` and then change the heading and the database specification to `test`.  (Do a second copy with heading `test_js` and database `test` if you want to set up the test_js environment needed for
 JavaScript-related tests.)
+1. Ensure that the database for your current enviroment (usually "development") is up to date.  You can test this by running
+
+    ```
+      rake db:version
+    ```
+and checking that the version number matches the last migration contained in the `db/migrate/` directory.  If a migration is needed, run
+
+    ```
+      rake db:migrate
+    ```
+*Note: this step assumes the current environment is configured in database.yml.
 1. Clone the current environment's database schema into the test database
 
     ```
     rake db:test:clone_structure
     ```
-This will purge any data and schema that were already in the test database, generate a new db/development_structure.sql, and then use this to recreate the test database with new, empty tables.  *Note: this step assumes the current environment (probably "development") has its database already set up with the correct database schema. *Note: By _test_ database, I mean the database that is configured as the database to be used by the `test` environment.  This is set in your config/database.yml file.  The _test_ database may or may not be named `test`.
+This will purge any data and schema that were already in the test database, generate a new db/development_structure.sql, and then use this to recreate the test database with new, empty tables. *Note: By _test_ database, I mean the database that is configured as the database to be used by the `test` environment.  This is set in your config/database.yml file.  The _test_ database may or may not be named `test`.
 * Note: I found that I ran into permissions problems when attempting this step.  To get around this, I started psql as a superuser and then ran "ALTER USER bety WITH SUPERUSER;" to make user `bety` a superuser as well.  This shouldn't be a security worry if you are just running tests on your own copy of BetyDB.  You may have to re-create the test database (previous step) after a failed clone attempt.]
 1. Populate the database from the fixtures:
 
