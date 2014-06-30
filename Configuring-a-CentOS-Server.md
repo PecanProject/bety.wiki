@@ -136,6 +136,9 @@ make install
 
 export PATH=/usr/local/qt-4.8.6/bin:$PATH
 export PATH=/usr/local/ruby-1.8.3/bin:$PATH
+# Before running the "gem" command, type "gem environment" and make sure the installation directory matches
+# the installation directory used by the BetyDB Rail application.  If you are using RVM, it should suffice
+# simply to switch the the root directory of the application, e.g. "cd /usr/local/ebi".
 gem install capybara-webkit
 ```
 
