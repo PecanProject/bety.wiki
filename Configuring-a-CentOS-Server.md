@@ -125,11 +125,26 @@ make
 make install
 ```
 
+If you plan to run the JavaScript-based rspec tests, you will also need to install qt:
+```
+wget http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-everywhere-opensource-src-4.8.6.tar.gz
+tar -xf qt-everywhere-opensource-src-4.8.6.tar.gz
+cd qt-everywhere-opensource-src-4.8.6
+./configure --prefix=/usr/local/qt-4.8.6
+make
+make install
+
+export PATH=/usr/local/qt-4.8.6/bin:$PATH
+export PATH=/usr/local/ruby-1.8.3/bin:$PATH
+gem install capybara-webkit
+```
+
 Then all the ruby gems bety needs.
 ```
 cd /usr/local/bety
 gem install bundler
 bundle install
+# (If you didn't install qt and capybara-webkit, you will need to run "bundle install --without test_js" instead.)
 ```
 Configuration for Bety:
 ```
