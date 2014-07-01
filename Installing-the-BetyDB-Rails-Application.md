@@ -79,6 +79,10 @@ This script assumes:
 * either (a) you are working on a Mac and are authorized for password-less access to the PostgreSQL command-line tools (dropdb, createdb, psql) as yourself, or 
     (b) you are _not_ working on a Mac but you _are_ authorized to run `sudo -u postgres ...` and user postgres has password-less access to the PostgreSQL command-line tools (usually the case by default on these systems).
 
+# Updating / Syncing the database
+
+See instructions [[Updating-BETY]]
+
 # Starting the BetyDB Rails Web Application
 
 1. cd to the bety directory, the directory you cloned the Rails code to.
