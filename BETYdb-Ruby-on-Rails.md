@@ -84,9 +84,18 @@ At this point, the site can be tested, both through the browser and by running t
 
 [to-do: protocol for pull requests, testing etc. #48]
 
-If new code requires database migrations, then the database should be
-dumped, and then the migrations should be run:
+### Running Migrations
 
+If new code requires database migrations, then the database should be
+dumped, and then the migrations should be run.  As noted above, you can find out whether there are migrations pending by comparing the result of
+```
+RAILS_ENV=production rake db:version
+```
+with the latest migration shown by
+```
+ls db/migrate
+```
+If migrations are required, dump the database and run the migrations:
 ```
 pg_dump ebi_production > [some suitable directory]/ebi_production.sql
 RAILS_ENV=production rake db:migrate
