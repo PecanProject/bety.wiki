@@ -52,7 +52,7 @@ This will purge any data and schema that were already in the test database, gene
 1. Populate the database from the fixtures:
 
     ```
-    rake db:fixtures:load RAILS_ENV=test
+    RAILS_ENV=test rake db:fixtures:load
     ```
 (The fixtures are YAML files under `test/fixtures`.)
 
