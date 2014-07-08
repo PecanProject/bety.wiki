@@ -101,7 +101,7 @@ If migrations are required, dump the database and run the migrations:
 pg_dump ebi_production > [some suitable directory]/ebi_production.psql
 # (Generally, after the dump file has been created, I rename it to include the timestamp 
 # information in the file name: ebi_production_YYYYMMDDhhmm.psql.  This way multiple dump 
-# file can be stored in the same directory.)
+# files can be stored in the same directory.)
 RAILS_ENV=production rake db:migrate
 ```
 
