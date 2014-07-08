@@ -56,7 +56,8 @@ To deploy and test the master branch
 ```{bash}
 cd /usr/local/ebi # or /usr/local/beta if deploying to beta
 # check the git status to be sure the copy is "clean"
-git status        # generally there shouldn't be any modified files
+git status        # generally there shouldn't be any modified files and you should be on the master branch
+# If you are on a "hotfix" branch, switch to the master branch, but make sure that any needed hot-fixes have been merged into master.
 git pull
 # check the gem bundle
 bundle check
