@@ -1,9 +1,9 @@
-h1. Whitespace conventions in our code
+# Whitespace conventions in our code
 
 We want to avoid introducing extraneous whitespace into our source files.  There are two kinds of extraneous whitespace that you generally won't see in your editor:
 
-# Extra whitespace at the end of a line ("trailing whitespace")
-# Tab characters
+1. Extra whitespace at the end of a line ("trailing whitespace")
+1. Tab characters
 
 I call tab characters "extraneous whitespace" because if your editor shows tab characters as 4 spaces and my editor shows them as 8 spaces, I'm going to see a lot more whitespace than you are seeing, and the code alignment is going to look all wrong.
 
@@ -39,13 +39,13 @@ You can combine this with the `git merge-base` command to find all of the whites
 
 Please always run this command before you submit a pull request!
 
-h1. A note on "fixing" existing formatting
+# A note on "fixing" existing formatting
 
 Often when I'm coding, I'm tempted to "fix" the formatting of a file I'm working on.  It's generally easier to understand the code I'm working on if it is nicely indented to show the logical structure.  But there is a drawback to reformatting code: If I want to run "git diff" to find out about the history of a file, I'm going to see a lot of differences I don't care about if the file has been reformatted.  And if I re-indent each line, commit the changes, and then run "git blame", it's going to look as though I am responsible for the latest change on each line.
 
 So here are my recommendations:
 
 * If you have to work extensively with a file, and reformatting it will help you to understand the code better, then go ahead and reformat it.  But if you do do this, please:
-** Look up and follow Rails code formatting guidelines (e.g., 2-space indentation levels, etc.)
-** Devote a single commit to just reformatting--don't include any "significant" code changes in that commit.  This will make it easier to figure out the history of a file and what significant code changes were made to it.
+  * Look up and follow Rails code formatting guidelines (e.g., 2-space indentation levels, etc.)
+  * Devote a single commit to just reformatting--don't include any "significant" code changes in that commit.  This will make it easier to figure out the history of a file and what significant code changes were made to it.
 * If you are only making minor changes to a file and don't need to reformat the file to figure out what you are doing, just leave the existing formatting alone.  Any new code you add, however, should follow good formatting conventions to the extent possible given that it may be surrounded by poorly-formatted code.
