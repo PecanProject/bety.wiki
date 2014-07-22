@@ -37,7 +37,11 @@ You can combine this with the `git merge-base` command to find all of the whites
 
 (If you local copy of master mirrors upstream/master, you can just use "master" in place of "upstream/master" here.)
 
-Please always run this command before you submit a pull request!
+If you created your branch off your local master branch and haven't changed your local master branch since then, you can just run
+
+    git diff --check master
+
+Please always run some version of the "git diff --check" command before you submit a pull request!
 
 # A note on "fixing" existing formatting
 
