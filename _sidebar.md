@@ -17,3 +17,5 @@
 #### [[Configuring BETYdb on a RHEL / CentOS Server | Configuring-a-CentOS-Server]]
 
 #### [[Running automated tests | Testing]]
+
+#### [[Some code formatting guidelines | Code-Formatting-Guidelines:-Whitespace-Conventions ]]
