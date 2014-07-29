@@ -2,7 +2,6 @@
 
 ## Preparing the test database.
 
-1. Create the test database (if it doesn't yet exist): `createdb -O bety test`
 1. Go to the root directory of the copy of the bety rails app you are testing.
 1. Ensure Rails has a test database configuration: open the file `config/database.yml`.  It should have a section the looks something like
 
@@ -31,24 +30,15 @@
     ```
 If it doesn't, you can copy the section for `development` and then change the heading and the database specification to `test`.  (Do a second copy with heading `test_js` and database `test` if you want to set up the test_js environment needed for
 JavaScript-related tests.)
-1. Ensure that the database for your current enviroment (usually "development") is up to date.  You can test this by running
+1. Create the test database by running
 
     ```
-      rake db:version
+    rake db:test:prepare
     ```
-and checking that the version number matches the last migration contained in the `db/migrate/` directory.  If a migration is needed, run
-
-    ```
-      rake db:migrate
-    ```
-*Note: this step assumes the current environment is configured in database.yml.
-1. Clone the current environment's database schema into the test database
-
-    ```
-    rake db:test:clone_structure
-    ```
-This will purge any data and schema that were already in the test database, generate a new db/development_structure.sql, and then use this to recreate the test database with new, empty tables. *Note: By _test_ database, I mean the database that is configured as the database to be used by the `test` environment.  This is set in your config/database.yml file.  The _test_ database may or may not be named `test`.
-* Note: I found that I ran into permissions problems when attempting this step.  To get around this, I started psql as a superuser and then ran "ALTER USER bety WITH SUPERUSER;" to make user `bety` a superuser as well.  This shouldn't be a security worry if you are just running tests on your own copy of BetyDB.  You may have to re-create the test database (previous step) after a failed clone attempt.]
+This will check for any pending migrations in the current environment's database.  If there are none, it will re-create the *\_structure.sql file for that environment (usually db/development_structure.sql), create the database for the test environment ("test" if you use the confiugration listed above) and then create the tables, views, functions, etc. mentioned in the _structure_ file.
+1. If there are pending migrations, run them ("`rake db:migrate`") and repeat the previous step.
+*Note: I found that I ran into permissions problems when attempting this step.  To get around this, I started psql as a superuser and then ran "ALTER USER bety WITH SUPERUSER;" to make user `bety` a superuser as well.  This shouldn't be a security worry if you are just running tests on your own copy of BetyDB.]
+1. If there are pending migrations, run them ("rake db:migrate") and repeat the previous step.
 1. Populate the database from the fixtures:
 
     ```
@@ -59,10 +49,33 @@ This will purge any data and schema that were already in the test database, gene
 
 ## Running the tests
 
-* The simplest way to run the tests is to simply run `rspec` from the root directory of the copy of the bety rails app you are testing. This will run all the tests under the "spec" directory.
-* Note: In order to successfully run JavaScript-based tests that require capybara-webkit, you will have to use the "test_db" environment: `RAILS_ENV=test_js rspec`
-* To run a specific file of tests, run `rspec path/to/testfile`.
-* You can run a specific test in a file by appending a line number: `rspec path/to/testfile:line_number_of_first_line_of_test`.  This command will appear under the "Failed examples" section of a test run (assuming the test failed); for example `rspec ./spec/features/management_integration_spec.rb:48`
+* The simplest way to run the tests is to simply run 
+
+    ```
+    RAILS_ENV=test_js rspec
+    ```
+from the root directory of the copy of the bety rails app you are testing. This will run all the tests under the "spec" directory, with support for JavaScript-based tests that require capybara-webkit enabled.
+* If you did not set up the test_js environment or did not install capybara-webkit, you can run all the tests that do not need webkit support with the command
+
+    ```
+    rspec --tag ~js
+    ```
+This will skip all the tests that have the tag `:js => true` and run all the others in the default testing environment (vis. "`test`").  Conversely, to run _only_ the tests requiring capybara-webkit, use the command
+
+    ```
+    RAILS_ENV=test_js rspec --tag js
+    ```
+* To run a specific file of tests, run `rspec path/to/testfile`, optionally specifying the test_js environment and/or using the --tag option to skip certain tests.
+* You can run a specific test in a file by appending a line number: 
+
+    ```
+    rspec path/to/testfile:line_number_of_first_line_of_test
+    ```
+This command will appear under the "Failed examples" section of a test run (assuming the test failed); for example 
+
+    ```
+    rspec ./spec/features/management_integration_spec.rb:48
+    ```
 * Some useful options to rspec are: 
   1. --fail-fast (Abort the run on first failure)
   2. --format doc (get nicely formatted output)
