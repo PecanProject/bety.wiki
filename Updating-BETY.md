@@ -3,8 +3,8 @@
 A new system is in place which will allow you to update the BETY database without loosing any local changes (this is still BETA though). To update the datbase and keep your changes, all you have to do is run the following:
 
 ```
-cd
-pecan/scripts/load.bety.sh
+cd pecan/scripts/
+./load.bety.sh
 ```
 
 ## Update the Rails app and schema
