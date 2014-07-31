@@ -70,15 +70,7 @@ RAILS_ENV=production rake db:version
 # possibly run migrations--see below
 touch tmp/restart.txt
 ```
-[Note: If the installation of the capybara-webkit gem fails and you can't or don't wish to install it, you can run bundle install with the `--without` option:
-```
-bundle install --without test_js
-```
-This is a "remembered" option, so that if you run just `bundle install` after that, it won't even try to install capybara-webkit (which is in the "test_js" section of the Gemfile).  If you subsequently _want_ to install capybara-webkit, run
-```
-bundle config --delete without
-```
-to undo the "without" option.]
+[Note: If you can't or don't wish to install the capybara-webkit gem, you can comment it out in the Gemfile.  It is only needed for testing the RSpec tests and it is only needed for a few of them.  To avoid running the tests that require it, run rspec with the "--tag ~js" option.]
 
 
 At this point, the site can be tested, both through the browser and by running the [[automated tests | Testing]].  [To do: write hints for running automated tests on production servers]
