@@ -5,7 +5,7 @@
 
 1. Git
 2. Ruby 1.9.1 (higher versions probably work as well); if you doing Rails development or if you are using Ruby for outside of BetyDB, you may want to install RVM so that you can easily switch between Rails versions and Gem sets
-3. PostgreSQL (see [Installing and Configuring PostgreSQL](Installing-PostgreSQL) for information on installing and configuring PostgreSQL)
+3. PostgreSQL with the PostGIS extension (see [Installing and Configuring PostgreSQL](Installing-PostgreSQL) for information on installing and configuring PostgreSQL)
 4. Apache web server (optional; developers in particular can simply use the built-in Rails server)
 
 In addition, the scripts below assume you have a working Bash shell.  (Windows users might be able to use Cygwin or some other some other port of Linux tools.)
@@ -32,15 +32,7 @@ gem install bundler # not needed if you already have bundler
 bundle install
 exit
 ```
-[Note: If the installation of the capybara-webkit gem fails and you can't or don't wish to install it, you can run bundle install with the `--without` option:
-```
-bundle install --without test_js
-```
-This is a "remembered" option, so that if you run just `bundle install` after that, it won't even try to install capybara-webkit (which is in the "test_js" section of the Gemfile).  If you subsequently _want_ to install capybara-webkit, run
-```
-bundle config --delete without
-```
-to undo the "without" option.]
+[Note: If you can't or don't wish to install the capybara-webkit gem, you can comment it out in the Gemfile before running bundle install.]
 
 Then configure BETY using the following commands:
 
@@ -50,7 +42,7 @@ cd $INSTALLATION_DIRECTORY/bety
 # setup bety database configuration
 cat > config/database.yml << EOF
 development:
-  adapter: postgresql
+  adapter: postgis
   encoding: utf-8
   reconnect: false
   database: bety
