@@ -17,6 +17,7 @@
 
     ```
 If it doesn't, you can copy the section for `development` and then change the heading and the database specification to `test`.
+1. If you haven't yet done so, add the PostGIS extension to the template1 database template (`psql -d template1 -c 'CREATE EXTENSION postgis'`).  This is needed because the test database is dropped and recreated every time you run the "prepare" task, and you want it to be created with the postgis extension so that tables that rely on it can be recreated.
 1. Create the test database by running
 
     ```
