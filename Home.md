@@ -22,4 +22,4 @@ Please cite the source of data as:
 * [Configuring BETYdb on a RHEL / CentOS Server](https://github.com/PecanProject/bety/wiki/Configuring-a-CentOS-Server)
 * [Running the RSpec Tests](Testing)
 * [User Interface / Widget Demonstration Pages](http://pecandev.igb.illinois.edu/)
-
+* [[Bulk Upload Design Notes]]
