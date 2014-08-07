@@ -70,6 +70,9 @@ RAILS_ENV=production rake db:version
 # possibly run migrations--see below
 touch tmp/restart.txt
 ```
+
+If you do not wish to install the test pieces you can run `bundle install --without test`.
+
 [Note: If you can't or don't wish to install the capybara-webkit gem, you can comment it out in the Gemfile.  It is only needed for testing the RSpec tests and it is only needed for a few of them.  To avoid running the tests that require it, run rspec with the "--tag ~js" option.]
 
 
