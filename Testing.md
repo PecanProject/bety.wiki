@@ -65,8 +65,9 @@ This command will appear under the "Failed examples" section of a test run (assu
     rspec ./spec/features/management_integration_spec.rb:48
     ```
 * Some useful options to rspec are: 
-  1. --fail-fast (Abort the run on first failure)
-  2. --format doc (get nicely formatted output)
+  1. --fail-fast: abort the run on first failure
+  2. --format documentation (-fd for short): get nicely formatted output
+  3. --backtrace (-b for short): get a full backtrace
 
 ## Troubleshooting
 
