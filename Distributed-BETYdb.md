@@ -33,6 +33,14 @@ Output:
 
 ### Tests
 
+## Feedback Tab
+
+New users and 'feedback tab' submissions are sent to all users with Admin privileges (gh-56).
+ 
+## Design
+
+No one has attempted this yet, but it should be simple to set up a system where each host is able to implement an institution or project specific design (e.g. colors, header, text on the front page). However, please keep the footer with citation information and sponsors intact. 
+
 ## Remaining concerns
 
 * to get latest data, have to query each server (or can get full dump from one server, but this is as out of date as the last sync)
