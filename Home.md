@@ -13,6 +13,7 @@ Please cite the source of data as:
 ## Implementation
 * [[Database Description and User's Guide | The-Biofuel-Ecophysiological-Traits-and-Yields-Database]]
 * [[Creating Maps from Model Output]]
+* [[Distributed Instances | Distributed-BETYdb]]
 
 ## Development / Production Server Environments:
 
