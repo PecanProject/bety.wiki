@@ -23,3 +23,4 @@ Please cite the source of data as:
 * [Running the RSpec Tests](Testing)
 * [User Interface / Widget Demonstration Pages](http://pecandev.igb.illinois.edu/)
 * [[Bulk Upload Design Notes]]
+* [[Updating BETYdb | Updating-BETY]]
