@@ -23,9 +23,9 @@ cd /usr/local/bety
 # update BETY to latest version
 git pull
 # install all required gems
-bundle install --without test_js
+bundle install --without test
 # update database
-rake db:migrate ﻿RAILS_ENV="production"
+RAILS_ENV="production" rake db:migrate 
 # restart BETY
 touch tmp/restart.txt
 ```
