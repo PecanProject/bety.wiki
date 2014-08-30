@@ -9,7 +9,6 @@
 ### For Developers:
 
 #### [[Ruby-on-Rails Application Overview | BETYdb-Ruby-on-Rails | BETYdb-Ruby-on-Rails#commenting-in-the-rails-models]]
-* [[Under construction]]
 
 #### [[Installing BETYdb | Installing-the-BetyDB-Rails-Application]]
 * [Installing and Configuring PostgreSQL](Installing-Postgresql)
