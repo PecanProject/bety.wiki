@@ -1,6 +1,12 @@
 # Distributed instances of BETYdb
 
-## Primary Key Allocations
+## Instructions for Importing Exporting Data
+
+See [[Updating-BETY]]
+
+## Technical Notes
+
+### Primary Key Allocations
 
 Assigning a unique set of primary key values to each instance of BETYdb allows each distributed system to create new records that can later be shared, and to import new records from other databases.
 
@@ -14,11 +20,9 @@ Any changes to existing records should be done on the server that owns that
 | Purdue| bilbo.bio.purdue.edu/bety | http://bilbo.bio.purdue.edu/bety |3,000,000,001-4,000,000,000|
 | Virtual Machine|localhost|  https://localhost:6480/bety|99,000,000,000-a zillion|
 
-## How it works
+### How it works
 
-### Sharing data
-
-#### Export
+#### Exporting Data
 
 The [dump.bety.sh](https://github.com/PecanProject/pecan/blob/master/scripts/dump.bety.sh) script does the following:
 * dumps all data except:
@@ -33,7 +37,7 @@ Output:
 * schema as .sql file, named after the most recent value in migrations table, to ensure that the data can be loaded (schema versions must match in order to sync)
 * each table exported as a csv file, and tar-zipped. (psql function '\copy')
 
-#### Importing Data from other servers
+#### Importing Data
 
 The [load.bety.sh](https://github.com/PecanProject/pecan/blob/master/scripts/load.bety.sh) script will import data from other servers.
 
@@ -41,7 +45,7 @@ The [load.bety.sh](https://github.com/PecanProject/pecan/blob/master/scripts/loa
 
 ## Feedback Tab
 
-New users and 'feedback tab' submissions are sent to all users with Admin privileges (gh-56).
+New users and 'feedback tab' submissions are sent to all users with Admin privileges ([gh-56](https://github.com/PecanProject/bety/issues/)).
  
 ## Design
 
