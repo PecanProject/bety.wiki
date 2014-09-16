@@ -4,7 +4,7 @@
 # Prerequisites
 
 1. Git
-2. Ruby 1.9.1 (higher versions probably work as well); if you doing Rails development or if you are using Ruby for outside of BetyDB, you may want to install RVM so that you can easily switch between Rails versions and Gem sets
+2. Ruby 1.9.1 (Ruby >= 2.0 cause errors, see [gh-141](https://github.com/PecanProject/bety/issues/141)); if you are doing Rails development or if you are using Ruby for outside of BETYdb, you may want to install RVM so that you can easily switch between Rails versions and Gem sets.
 3. PostgreSQL with the PostGIS extension (see [Installing and Configuring PostgreSQL](Installing-PostgreSQL) for information on installing and configuring PostgreSQL)
 4. Apache web server (optional; developers in particular can simply use the built-in Rails server)
 
