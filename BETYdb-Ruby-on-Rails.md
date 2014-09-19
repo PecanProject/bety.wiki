@@ -36,6 +36,10 @@ At the end of each sprint (or set of sprints, when ready to deploy a new version
   1. If any code changes were made after the sprint review, redeploy and test on pecandev and on ebi-forecast's beta site.
   1. Deploy and test the latest master version on `ebi-forecast.igb.illinois.edu:/usr/local/ebi`
   3. Tag the published release.
+  1. Ask David to 
+    * post via the BETYdatabase account on Twitter
+    * add doi to release 
+
 
 ### Version Numbering
 
