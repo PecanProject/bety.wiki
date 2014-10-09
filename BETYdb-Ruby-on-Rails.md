@@ -122,6 +122,8 @@ deployments of the BetyDB database should have precisely the same
 structure.  But in case they do not, we want to capture what is
 actually be used live.)
 
+Note that we no longer use the `schema.rb` file.  The `structure.sql` files allow for complete documentation of the database structure, including features that (by default) are not expressible in the `schema.rb` file.  <strong>production_structure.sql is the canonical specification of the complete database schema, the schema which the Rails code is meant to be run against.</strong>
+
 ## Commenting in the Rails Models
 
 
