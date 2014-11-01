@@ -26,7 +26,7 @@ Any changes to existing records should be done on the server that owns that
 |---|---|---|---|
 | University of Illinois|ebi-forecast.igb.illinois.edu| https://betydb.org| 1-1,000,000,000|
 | Boston University| | |1,000,000,001-2,000,000,000|
-| Brookhaven National Lab|  | |  2,000,000,001-3,000,000,000|
+| Brookhaven National Lab|test.esh.bnl.gov| |  2,000,000,001-3,000,000,000|
 | Purdue| bilbo.bio.purdue.edu/bety | http://bilbo.bio.purdue.edu/bety |3,000,000,001-4,000,000,000|
 | Virtual Machine|localhost|  https://localhost:6480/bety|99,000,000,000-a zillion|
 
