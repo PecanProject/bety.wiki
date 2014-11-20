@@ -6,6 +6,8 @@ We use RSpec with Capybara for testing the BETYdb Rails application.  If you are
 
 [Note: The instructions below assume that the current Rails environment is `development` (the default).  If you have set it to something else (for example, by running `export RAILS_ENV=production`--you might do this, for example, if you only run BETYdb in production mode and didn't bother to set up a development environment or a development database), modify these instructions accordingly.]
 
+1. If you haven't yet done so, add the PostGIS extension to the default template database, `template1`.  The simplest way to do this is to add the PostGIS extension to the `template1` database template (`psql -d template1 -c 'CREATE EXTENSION postgis'`).  This is needed because the test database is dropped and recreated every time you run the "prepare" task, and you want it to be created with the PostGIS extension so that tables that rely on it can be recreated.
+Alternatively, create a new template database that includes the PostGIS extension.  (See below for instructions.)
 1. Go to the root directory of the copy of BETYdb that you are testing.
 1. Ensure Rails has a test database configuration: open the file `config/database.yml`.  It should have a section that looks something like
 
@@ -20,17 +22,20 @@ We use RSpec with Capybara for testing the BETYdb Rails application.  If you are
       password: bety
 
     ```
-If it doesn't, you can copy the section for `development` and then change the heading and the database specification to `test`.
-1. If you haven't yet done so, add the PostGIS extension to the template1 database template (`psql -d template1 -c 'CREATE EXTENSION postgis'`).  This is needed because the test database is dropped and recreated every time you run the "prepare" task, and you want it to be created with the postgis extension so that tables that rely on it can be recreated.
+If it doesn't, you can copy the section for `development` and then change the heading and the database specification to `test`.  If you wish to use a template database other than the default (`template1`), also add a line of the form
+
+    ```yaml
+      template: [your template name]
+    ````
+
 1. Create the test database by running
 
     ```
     rake db:test:prepare
     ```
-This will check for any pending migrations in the current environment's database.  If there are none, it will re-create the *\_structure.sql file for that environment (usually db/development_structure.sql), create the database for the testing environments ("test" if you use the confiugration listed above) and then create the tables, views, functions, etc. mentioned in the _structure_ file.  _Note that we no longer use the `schema.rb` file_ (see https://github.com/PecanProject/bety/issues/44). The `config.active_record.schema_format` setting has been changed from `:ruby` to `:sql` to permit complete documentation of the database structure, including features that (by default) are not expressible in the `schema.rb` file.  <strong>production_structure.sql is the canonical specification of the complete database schema, the schema which the Rails code is meant to be run against.</strong>
+This will check for any pending migrations in the development database.  If there are none, it will re-create the `db/development_structure.sql` file for that environment, create the database for the testing environment ("test" if you use the configuration listed above), and then create the tables, views, functions, etc. mentioned in the _structure_ file.  _Note that we no longer use the `schema.rb` file_ (see https://github.com/PecanProject/bety/issues/44). The `config.active_record.schema_format` setting has been changed from `:ruby` to `:sql` to permit complete documentation of the database structure, including features that (by default) are not expressible in the `schema.rb` file.  <strong>production_structure.sql is the canonical specification of the complete database schema; this is the schema which the Rails code is meant to be run against.</strong>
 1. If there are pending migrations, run them ("`rake db:migrate`") and repeat the previous step.
-*Note: I found that I ran into permissions problems when attempting this step.  To get around this, I started psql as a superuser and then ran "ALTER USER bety WITH SUPERUSER;" to make user `bety` a superuser as well.  This shouldn't be a security worry if you are just running tests on your own copy of BetyDB.]
-1. If there are pending migrations, run them ("rake db:migrate") and repeat the previous step.
+*Note: I found that I ran into permissions problems when attempting this step.  To get around this, I started psql as a superuser and then ran "ALTER USER bety WITH SUPERUSER;" to make user `bety` a superuser as well.  This shouldn't be a security worry if you are just running tests on your own copy of BETYdb.]
 1. Populate the database from the fixtures:
 
     ```
