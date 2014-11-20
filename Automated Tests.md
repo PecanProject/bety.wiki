@@ -1,8 +1,12 @@
-# Running the RSpec tests on betydb.
+We use RSpec with Capybara for testing the BETYdb Rails application.  If you are involved in changing code, you should run the entire test suite before submitting a pull request.  If you discover a bug, you may wish to _write_ a failing test that demonstrates the bug, one that will pass once the bug is fixed.
+
+# Running the RSpec tests on BETYdb.
 
 ## Preparing the test database.
 
-1. Go to the root directory of the copy of the bety rails app you are testing.
+[Note: The instructions below assume that the current Rails environment is `development` (the default).  If you have set it to something else (for example, by running `export RAILS_ENV=production`--you might do this, for example, if you only run BETYdb in production mode and didn't bother to set up a development environment or a development database), modify these instructions accordingly.]
+
+1. Go to the root directory of the copy of BETYdb that you are testing.
 1. Ensure Rails has a test database configuration: open the file `config/database.yml`.  It should have a section that looks something like
 
     ```yaml
