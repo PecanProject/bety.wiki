@@ -81,3 +81,23 @@ This command will appear under the "Failed examples" section of a test run (assu
 ## Troubleshooting
 
 Sometimes it is useful to carry out a features test manually as a web site user.  To do this, start up the rails server in the _test_ environment using the command `rails s -etest`.  Many or most of the features tests are written in such a way that you can figure out exactly what actions to carry out in order to mimic the test.
+
+Alternatively, use the the Selenium JavaScript driver in place of Capybara Webkit.  The spec_helper file is set up to switch drivers automatically if you have set the environment variable RAILS_DEBUG=true.  For example:
+
+   
+        RAILS_DEBUG=true rspec -t js
+   
+
+will run all your JavaScript-based tests using the Selenium JavaScript driver.
+
+With the Selenium JavaScript driver in place, each test having the `js: true` in its opening line will be run by opening a copy of Firefox and replicating all of the actions specified in the test.  If you wish to insert a break point at any point in the test so that you can see the state of the browser at that point, add the line `binding.pry` at the point at which you want to suspend the test.  When running the test, pressing `Ctrl-D` at the command line will signal the test to continue.  [Note: `binding.pry` will cause an error if your JavaScript driver is not Selenium.  So if you switch back to running your test under Capybara Webkit, remove or comment out your breakpoints.]
+
+Note that even tests that don't normally use a JavaScript driver can be debugged with Selenium--simply change the opening line.  For example, if you change the opening line of a test from
+
+    it 'should return "Editing Citation" ' do
+
+to
+
+    it 'should return "Editing Citation" ', js: true do
+
+the test will be run with a JavaScript driver (Selenium, if you set RAILS_DEBUG=true).  Then you can add `binding.pry` breakpoint lines as needed and see the test in action.
