@@ -101,3 +101,25 @@ to
     it 'should return "Editing Citation" ', js: true do
 
 the test will be run with a JavaScript driver (Selenium, if you set RAILS_DEBUG=true).  Then you can add `binding.pry` breakpoint lines as needed and see the test in action.
+
+## Creating a new PostGIS-enabled database template
+
+As mentioned above, you must have a PostGIS-enabled database template set up in order for the `rake db:test:prepare` command to work.  The easiest way to do this is to add the PostGIS extension to the default database template, which is called `template`.  This can be done with the command
+
+    psql -d template1 -c 'CREATE EXTENSION postgis'
+
+But you may not want to do this, as this will cause _all_ the databases you create to be PostGIS-enabled unless you explicitly specify a non-default template when you are creating them.
+
+So here is how to create a new PostGIS-enabled database template:
+
+1. Start psql and then run the following commands:
+1. `CREATE DATABASE template_bety;`.  (You can name the template anything you like as long as it's not the name of an existing database.)
+1. `\c template_bety`
+1. `CREATE EXTENSION postgis;`
+1. `UPDATE pg_database SET datistemplate = TRUE WHERE datname = 'template_bety';`
+1. Finally, add the line
+
+   ```
+   template: template_bety
+   ```
+to the test database section of your `database.yml` file.
