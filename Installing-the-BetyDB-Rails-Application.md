@@ -50,7 +50,7 @@ bundle install --without=production
 
 the bundler will skip installation of passenger.
 
-Moreover, this is a "remembered" option, so the next time you run `bundle install`, it will remember not to install production-only Gems even if you haven't specified the `--without` option.  Furthermore, this "remembered option" is also respected by WEBrick, the default Rails server, so it won't complain that you didn't install the passenger Gem.
+Moreover, this is a "remembered" option: the next time you run `bundle install`, it will remember not to install production-only Gems even if you haven't specified the `--without` option.  Furthermore, this "remembered option" is also respected by WEBrick, the default Rails server, so it won't complain that you didn't install the passenger Gem.
 
 As another example, the `capybara-webkit` Gem is difficult and time-consuming to install on some platforms, and unless you are running the RSpec tests, you can do without it.  (In fact, even if you _are_ running RSpec tests, most of the tests don't use `capybara-webkit`, and for those that do, you can either skip them or tell them to use `selenium-webdriver` instead.)
 
