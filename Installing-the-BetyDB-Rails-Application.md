@@ -29,7 +29,7 @@ git clone https://github.com/PecanProject/bety.git
 # install gems
 cd bety
 gem install bundler # not needed if you already have bundler
-bundle install
+bundle install # Use the --without option to avoid installing certain groups of Gems; see below.
 exit
 ```
 [Note: If you can't or don't wish to install the capybara-webkit gem, you can comment it out in the Gemfile before running bundle install.]
