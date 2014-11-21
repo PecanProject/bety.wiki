@@ -12,6 +12,8 @@ In addition, the scripts below assume you have a working Bash shell.  (Windows u
 
 # Installing the Rails Application
 
+## Installing the Rails code and Ruby Gems
+
 Run these commands to get the Rails code and the Ruby Gems that it uses:
 
 ```bash
@@ -34,7 +36,51 @@ exit
 ```
 [Note: If you can't or don't wish to install the capybara-webkit gem, you can comment it out in the Gemfile before running bundle install.]
 
-Then configure BETY using the following commands:
+### Minimizing Gem Installation
+
+Certain Ruby Gems are difficult or time-consuming to install on certain platforms, and if they are not essential to your work, you may wish to avoid installing them.
+
+If you look at the Gemfile in the root directory of the BETYdb Rails code, you will see the certain Gems are specified within _group_ blocks; this means they are intended to be used only in certain contexts.  If you don't intend to use BETYdb within those contexts, you may safely use the `--without` option to `bundle install` to exclude the Gems used only in those contexts.
+
+As an example, the passenger Gem is used only in the production environment.  Therefore, it is in a `production` group within the Gemfile.  If you run
+
+```
+bundle install --without=production
+```
+
+the bundler will skip installation of passenger.
+
+Moreover, this is a "remembered" option, so the next time you run `bundle install`, it will remember not to install production-only Gems even if you haven't specified the `--without` option.  Furthermore, this "remembered option" is also respected by WEBrick, the default Rails server, so it won't complain that you didn't install the passenger Gem.
+
+As another example, the `capybara-webkit` Gem is difficult and time-consuming to install on some platforms, and unless you are running the RSpec tests, you can do without it.  (In fact, even if you _are_ running RSpec tests, most of the tests don't use `capybara-webkit`, and for those that do, you can either skip them or tell them to use `selenium-webdriver` instead.)
+
+`capybara-webkit` is in a group called `javascript_testing`, so to avoid installing it, run
+
+```
+bundle install --without=javascript_testing
+```
+
+To see what the remembered "without" options are, run
+
+```
+bundle config
+```
+
+You can also use `bundle config` to specify directly what groups Bundler should skip.  For example, to tell Bundler to ignore all groups except the production group, pass a colon-separated list containing all of the _other_ groups to `bundle config without`:
+
+```
+bundle config without development:test:javascript_testing:debug
+```
+
+To revert to installing everything when you run `bundle install`, remove the `without` setting from the configuration with
+
+```
+bundle config --delete without
+```
+
+## Configuring Rails
+
+Configure the BETYdb Rails application using the following commands:
 
 ```bash
 cd $INSTALLATION_DIRECTORY/bety
