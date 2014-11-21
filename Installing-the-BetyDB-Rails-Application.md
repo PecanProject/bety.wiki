@@ -66,10 +66,10 @@ To see what the remembered "without" options are, run
 bundle config
 ```
 
-You can also use `bundle config` to specify directly what groups Bundler should skip.  For example, to tell Bundler to ignore all groups except the production group, pass a colon-separated list containing all of the _other_ groups to `bundle config without`:
+You can also use `bundle config` to specify directly what groups Bundler should skip.  For example, to tell Bundler to ignore all groups except the production group, pass a colon-separated list containing all of the _other_ groups to `bundle config --local without`:
 
 ```
-bundle config without development:test:javascript_testing:debug
+bundle config --local without development:test:javascript_testing:debug
 ```
 
 To revert to installing everything when you run `bundle install`, remove the `without` setting from the configuration with
