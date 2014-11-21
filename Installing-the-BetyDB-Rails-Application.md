@@ -104,7 +104,7 @@ REST_AUTH_DIGEST_STRETCHES = 10
 EOF
 ```
 
-# Installing the Database
+## Installing the Database
 
 In the `script` directory of the bety Rails installation, find and run the update.psql.sh script:
 
