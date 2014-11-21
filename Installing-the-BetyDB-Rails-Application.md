@@ -38,7 +38,7 @@ exit
 
 ### Minimizing Gem Installation
 
-Certain Ruby Gems are difficult or time-consuming to install on certain platforms, and if they are not essential to your work, you may wish to avoid installing them.
+Certain Ruby Gems are difficult or time-consuming to install on certain platforms, and if they are not essential to your work, you may wish to avoid installing them.  (If this isn't a concern, you may skip this section.)
 
 If you look at the Gemfile in the root directory of the BETYdb Rails code, you will see the certain Gems are specified within _group_ blocks; this means they are intended to be used only in certain contexts.  If you don't intend to use BETYdb within those contexts, you may safely use the `--without` option to `bundle install` to exclude the Gems used only in those contexts.
 
