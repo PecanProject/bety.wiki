@@ -90,7 +90,7 @@ Alternatively, use the the Selenium JavaScript driver in place of Capybara Webki
 
 will run all your JavaScript-based tests using the Selenium JavaScript driver.
 
-With the Selenium JavaScript driver in place, each test having the `js: true` in its opening line will be run by opening a copy of Firefox and replicating all of the actions specified in the test.  If you wish to insert a break point at any point in the test so that you can see the state of the browser at that point, add the line `binding.pry` at the point at which you want to suspend the test.  When running the test, pressing `Ctrl-D` at the command line will signal the test to continue.  [Note: `binding.pry` will cause an error if your JavaScript driver is not Selenium.  So if you switch back to running your test under Capybara Webkit, remove or comment out your breakpoints.]
+With the Selenium JavaScript driver in place, each test having `js: true` in its opening line will be run by opening a copy of Firefox and replicating all of the actions specified in the test.  If you wish to insert a break point at any point in the test so that you can see the state of the browser at that point, add the line `binding.pry` at the point at which you want to suspend the test.  When running the test, pressing `Ctrl-D` at the command line will signal the test to continue.  [Note: `binding.pry` will cause an error if your JavaScript driver is not Selenium.  So if you switch back to running your test under Capybara Webkit, remove or comment out your breakpoints.]
 
 Note that even tests that don't normally use a JavaScript driver can be debugged with Selenium--simply change the opening line.  For example, if you change the opening line of a test from
 
