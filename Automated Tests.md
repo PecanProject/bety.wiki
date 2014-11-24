@@ -51,13 +51,13 @@ This will check for any pending migrations in the development database.  If ther
     ```
     rspec
     ```
-from the root directory of the copy of the bety rails app you are testing. This will run all the tests under the "spec" directory.
+from the root directory of the copy BETYdb that you are testing. This will run all the tests under the "spec" directory.
 * If you did not install capybara-webkit, you can run all the tests that do not need webkit support with the command
 
     ```
     rspec --tag ~js
     ```
-This will skip all the tests that have the tag `:js => true` and run all the others.  Conversely, to run _only_ the tests requiring capybara-webkit, use the command
+This will skip all the tests that have the tag `:js => true` and run all the others.  (See the [Troubleshooting](#troubleshooting) section below for an alternative to capybara-webkit for running tests that need a JavaScript driver.)  Conversely, to run _only_ the tests requiring capybara-webkit, use the command
 
     ```
     RAILS_ENV=test_js rspec --tag js
