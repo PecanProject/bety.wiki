@@ -7,7 +7,7 @@ We use RSpec with Capybara for testing the BETYdb Rails application.  If you are
 [Note: The instructions below assume that the current Rails environment is `development` (the default).  If you have set it to something else (for example, by running `export RAILS_ENV=production`--you might do this, for example, if you only run BETYdb in production mode and didn't bother to set up a development environment or a development database), modify these instructions accordingly.]
 
 1. If you haven't yet done so, add the PostGIS extension to the default template database, `template1`.  The simplest way to do this is to add the PostGIS extension to the `template1` database template (`psql -d template1 -c 'CREATE EXTENSION postgis'`).  This is needed because the test database is dropped and recreated every time you run the "prepare" task, and you want it to be created with the PostGIS extension so that tables that rely on it can be recreated.
-Alternatively, create a new template database that includes the PostGIS extension.  (See [[ below | creating-a-new-postgis-enabled-database-template ]] for instructions.)
+Alternatively, create a new template database that includes the PostGIS extension.  (See [below](#creating-a-new-postgis-enabled-database-template) for instructions.)
 1. Go to the root directory of the copy of BETYdb that you are testing.
 1. Ensure Rails has a test database configuration: open the file `config/database.yml`.  It should have a section that looks something like
 
