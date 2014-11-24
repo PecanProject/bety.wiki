@@ -21,7 +21,7 @@ Please cite the source of data as:
 * [Database Constraints](https://authorea.com/users/5574/articles/6719/)
 * [Installing BETYdb](Installing-the-BetyDB-Rails-Application)
 * [Configuring BETYdb on a RHEL / CentOS Server](https://github.com/PecanProject/bety/wiki/Configuring-a-CentOS-Server)
-* [Running the RSpec Tests](Testing)
+* [[Running the RSpec Tests | Automated-Tests]]
 * [User Interface / Widget Demonstration Pages](http://pecandev.igb.illinois.edu/)
 * [[Bulk Upload Design Notes]]
 * [[Updating BETYdb | Updating-BETY]]
