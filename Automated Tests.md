@@ -33,7 +33,7 @@ If it doesn't, you can copy the section for `development` and then change the he
     ```
     bundle exec rake db:test:prepare
     ```
-[Note: If you are using RVM version 1.11 or later, you can omit the "bundle exec" portion of all rake commands.  For example, the command above could just be typed as
+[Note: If you are using RVM version 1.11 or later, you can omit the "bundle exec" portion of all rake and rspec commands.  For example, the command above could just be typed as
    ```
    rake db:test:prepare
    ```
@@ -54,29 +54,29 @@ This will check for any pending migrations in the development database.  If ther
 * The simplest way to run the tests is to simply run 
 
     ```
-    rspec
+    bundle exec rspec
     ```
-from the root directory of the copy BETYdb that you are testing. This will run all the tests under the "spec" directory.
+(or just `rspec` if you are using RVM > 1.11) from the root directory of the copy BETYdb that you are testing. This will run all the tests under the "spec" directory.
 * If you did not install capybara-webkit, you can run all the tests that do not need webkit support with the command
 
     ```
-    rspec --tag ~js
+    bundle exec rspec --tag ~js
     ```
 This will skip all the tests that have the tag `:js => true` and run all the others.  (See the [Troubleshooting](#troubleshooting) section below for an alternative to capybara-webkit for running tests that need a JavaScript driver.)  Conversely, to run _only_ the tests requiring capybara-webkit, use the command
 
     ```
-    RAILS_ENV=test_js rspec --tag js
+    RAILS_ENV=test_js bundle exec rspec --tag js
     ```
-* To run a specific file of tests, run `rspec path/to/testfile`, optionally using the --tag option to skip certain tests.
+* To run a specific file of tests, run `bundle exec rspec path/to/testfile`, optionally using the --tag option to skip certain tests.
 * You can run a specific test in a file by appending a line number: 
 
     ```
-    rspec path/to/testfile:line_number_of_first_line_of_test
+    bundle exec rspec path/to/testfile:line_number_of_first_line_of_test
     ```
 This command will appear under the "Failed examples" section of a test run (assuming the test failed); for example 
 
     ```
-    rspec ./spec/features/management_integration_spec.rb:48
+    bundle exec rspec ./spec/features/management_integration_spec.rb:48
     ```
 * Some useful options to rspec are: 
   1. --fail-fast: abort the run on first failure
@@ -90,7 +90,7 @@ Sometimes it is useful to carry out a features test manually as a web site user.
 Alternatively, use the the Selenium JavaScript driver in place of Capybara Webkit.  The spec_helper file is set up to switch drivers automatically if you have set the environment variable RAILS_DEBUG=true.  For example:
 
    
-        RAILS_DEBUG=true rspec -t js
+        RAILS_DEBUG=true bundle exec rspec -t js
    
 
 will run all your JavaScript-based tests using the Selenium JavaScript driver.
