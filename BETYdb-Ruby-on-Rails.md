@@ -70,10 +70,16 @@ bundle install
 # look at the migrations directory and note the date of the last migration:
 ls db/migrate
 # check the version of the database to see if any migrations will need to be applied
-RAILS_ENV=production rake db:version
+RAILS_ENV=production bundle exec rake db:version
 # possibly run migrations--see below
 touch tmp/restart.txt
 ```
+
+[Note: If you are using RVM version 1.11 or later, you can omit the "bundle exec" portion of all rake commands.  For example, the command above could just be typed as
+```
+RAILS_ENV=production rake db:version
+```
+]
 
 If you do not wish to install the test pieces you can run `bundle install --without test`.
 
@@ -89,7 +95,7 @@ At this point, the site can be tested, both through the browser and by running t
 If new code requires database migrations, then the database should be
 dumped, and then the migrations should be run.  As noted above, you can find out whether there are migrations pending by comparing the result of
 ```
-RAILS_ENV=production rake db:version
+RAILS_ENV=production bundle exec rake db:version
 ```
 with the latest migration shown by
 ```
@@ -101,7 +107,7 @@ pg_dump ebi_production > [some suitable directory]/ebi_production.psql
 # (Generally, after the dump file has been created, I rename it to include the timestamp 
 # information in the file name: ebi_production_YYYYMMDDhhmm.psql.  This way multiple dump 
 # files can be stored in the same directory.)
-RAILS_ENV=production rake db:migrate
+RAILS_ENV=production bundle exec rake db:migrate
 ```
 
 **It is especially important to dump the database if any of the pending migrations will delete data!**
@@ -109,7 +115,7 @@ RAILS_ENV=production rake db:migrate
 An up-to-date copy of db/production_structure.sql should be generated and checked in:
 
 ```
-RAILS_ENV=production rake db:structure:dump
+RAILS_ENV=production bundle exec rake db:structure:dump
 git add db/production_structure.sql
 git commit
 git push
