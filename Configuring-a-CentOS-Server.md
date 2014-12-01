@@ -221,9 +221,9 @@ source `rvm gemdir`
 Finally run the tests 
 ```
 cd /usr/local/eby/bety/
-bundle exec rake db:test:prepare && bundle exec rake db:fixtures:load RAILS_ENV=test && rspec spec/
+bundle exec rake db:test:prepare && bundle exec rake db:fixtures:load RAILS_ENV=test && bundle exec rspec spec/
 ```
-[Note: If you are using RVM version 1.11 or later, you can omit the "bundle exec" portion of all rake commands.  For example, the command above could just be typed as
+[Note: If you are using RVM version 1.11 or later, you can omit the "bundle exec" portion of all rake  and rspec commands.  For example, the command above could just be typed as
    ```
    rake db:test:prepare && rake db:fixtures:load RAILS_ENV=test && rspec spec/
    ```
