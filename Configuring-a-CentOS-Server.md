@@ -221,9 +221,13 @@ source `rvm gemdir`
 Finally run the tests 
 ```
 cd /usr/local/eby/bety/
-rake db:test:load && rake db:fixtures:load RAILS_ENV=test && rspec spec/
+bundle exec rake db:test:prepare && bundle exec rake db:fixtures:load RAILS_ENV=test && rspec spec/
 ```
-
+[Note: If you are using RVM version 1.11 or later, you can omit the "bundle exec" portion of all rake commands.  For example, the command above could just be typed as
+   ```
+   rake db:test:prepare && rake db:fixtures:load RAILS_ENV=test && rspec spec/
+   ```
+]
 
 ###Install Models
 Install the models biocro, sipnet, and ED as they are installed [here](https://github.com/PecanProject/pecan/wiki/Installing-PEcAn#install-models). 
@@ -291,4 +295,3 @@ R --vanilla < scripts/install.dependencies.R
 # compile pecan
 ./scripts/build.sh
 ```
-
