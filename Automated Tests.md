@@ -121,6 +121,11 @@ So here is how to create a new PostGIS-enabled database template:
 1. `CREATE DATABASE template_bety;`.  (You can name the template anything you like as long as it's not the name of an existing database.)
 1. `\c template_bety`
 1. `CREATE EXTENSION postgis;`
+1. Change the owner of the newly-created table `spacial_ref_sys` to `bety` (or to the user whose username you specified in the "test" section of `config/database.yml`):
+
+   ```
+   ALTER TABLE spatial_ref_sys OWNER TO bety;
+   ```
 1. `UPDATE pg_database SET datistemplate = TRUE WHERE datname = 'template_bety';`
 1. Finally, add the line
 
