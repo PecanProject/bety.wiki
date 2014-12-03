@@ -126,6 +126,7 @@ So here is how to create a new PostGIS-enabled database template:
    ```
    ALTER TABLE spatial_ref_sys OWNER TO bety;
    ```
+This will avoid permissions problems when you try to load fixtures into your test database in the case where you haven't made user `bety` a superuser.
 1. `UPDATE pg_database SET datistemplate = TRUE WHERE datname = 'template_bety';`
 1. Finally, add the line
 
