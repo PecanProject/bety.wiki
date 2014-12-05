@@ -118,7 +118,11 @@ But you may not want to do this, as this will cause _all_ the databases you crea
 So here is how to create a new PostGIS-enabled database template:
 
 1. Start psql and then run the following commands:
-1. `CREATE DATABASE template_bety;`.  (You can name the template anything you like as long as it's not the name of an existing database.)
+1. `CREATE DATABASE template_bety;`.  (You can name the template anything you like as long as it's not the name of an existing database.  Also, if you have made changes to template1 and want to ensure that template_bety is created from a "pristine" template, create it from template0:
+   ```
+   CREATE DATABASE template_bety TEMPLATE template0;
+   ```
+)
 1. `\c template_bety`
 1. `CREATE EXTENSION postgis;`
 1. Change the owner of the newly-created table `spacial_ref_sys` to `bety` (or to the user whose username you specified in the "test" section of `config/database.yml`):
