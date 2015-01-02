@@ -28,6 +28,7 @@ Any changes to existing records should be done on the server that owns that
 | Boston University| | |1,000,000,001-2,000,000,000|
 | Brookhaven National Lab|test.esh.bnl.gov|http://test.esh.bnl.gov/bety|  2,000,000,001-3,000,000,000|
 | Purdue| bilbo.bio.purdue.edu/bety | http://bilbo.bio.purdue.edu/bety |3,000,000,001-4,000,000,000|
+| Virginia Tech| | |4,000,000,001-5,000,000,000|
 | Virtual Machine|localhost|  https://localhost:6480/bety|99,000,000,000-a zillion|
 
 ### How it works
