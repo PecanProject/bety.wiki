@@ -1,20 +1,5 @@
 # Distributed instances of BETYdb
 
-## Primary Key Allocations
-
-Assigning a unique set of primary key values to each instance of BETYdb allows each distributed system to create new records that can later be shared, and to import new records from other databases.
-
-Any changes to existing records should be done on the server that owns that
-
-|Institution | server | url | id | allocated primary key values| 
-|---|---|---|---|---|
-| University of Illinois|ebi-forecast.igb.illinois.edu| https://betydb.org| 0 | 1-1,000,000,000|
-| Boston University| | | 1 | 1,000,000,001-2,000,000,000|
-| Brookhaven National Lab|test.esh.bnl.gov|http://test.esh.bnl.gov/bety|  2 | 2,000,000,001-3,000,000,000|
-| Purdue| bety.bio.purdue.edu | http://bety.bio.purdue.edu/ | 3 | 3,000,000,001-4,000,000,000|
-| Virginia Tech| | | 4 | 4,000,000,001-5,000,000,000|
-| Virtual Machine|localhost|  https://localhost:6480/bety| 99 | 99,000,000,000-a zillion|
-
 ## Syncing Databases
 
 ### Exporting Data
@@ -43,6 +28,22 @@ MYSITE=X REMOTESITE=Y load.bety.sh
 This will set the number range based on the `MYSITE` variable
 
 > (1,000,000,000 * MYSITE) - ((1,000,000,000 * (MYSITE + 1)) - 1)
+
+
+## Primary Key Allocations
+
+Assigning a unique set of primary key values to each instance of BETYdb allows each distributed system to create new records that can later be shared, and to import new records from other databases.
+
+Any changes to existing records should be done on the server that owns that
+
+|Institution | server | url | id | allocated primary key values| 
+|---|---|---|---|---|
+| University of Illinois|ebi-forecast.igb.illinois.edu| https://betydb.org| 0 | 1-1,000,000,000|
+| Boston University| | | 1 | 1,000,000,001-2,000,000,000|
+| Brookhaven National Lab|test.esh.bnl.gov|http://test.esh.bnl.gov/bety|  2 | 2,000,000,001-3,000,000,000|
+| Purdue| bety.bio.purdue.edu | http://bety.bio.purdue.edu/ | 3 | 3,000,000,001-4,000,000,000|
+| Virginia Tech| | | 4 | 4,000,000,001-5,000,000,000|
+| Virtual Machine|localhost|  https://localhost:6480/bety| 99 | 99,000,000,000-a zillion|
 
 ## Feedback Tab
 
