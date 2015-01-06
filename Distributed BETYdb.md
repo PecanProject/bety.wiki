@@ -30,7 +30,7 @@ This will set the number range based on the `MYSITE` variable
 > (1,000,000,000 * MYSITE) - ((1,000,000,000 * (MYSITE + 1)) - 1)
 
 
-## Primary Key Allocations
+### Primary Key Allocations
 
 Assigning a unique set of primary key values to each instance of BETYdb allows each distributed system to create new records that can later be shared, and to import new records from other databases.
 
