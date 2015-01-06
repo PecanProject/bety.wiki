@@ -32,7 +32,7 @@ Output:
 * schema as .sql file, named after the most recent value in migrations table, to ensure that the data can be loaded (schema versions must match in order to sync)
 * each table exported as a csv file, and tar-zipped. (psql function '\copy')
 
-### Instructions for Importing Exporting Data
+### Instructions for Importing Data
 
 You can sync a local instance of the BETYdb database with other instances. The [load.bety.sh](https://github.com/PecanProject/pecan/blob/master/scripts/load.bety.sh) script will import data from other servers.
 
