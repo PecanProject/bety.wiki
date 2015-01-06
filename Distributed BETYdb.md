@@ -1,19 +1,6 @@
 # Distributed instances of BETYdb
 
-## Instructions for Importing Exporting Data
-
-You can sync a local instance of the BETYdb database with other instances.
-
-This is done using the [`load.bety.sh`](https://github.com/PecanProject/pecan/blob/master/scripts/load.bety.sh) script:
-
-```sh
-MYSITE=X REMOTESITE=Y load.bety.sh
-```
-This will set the number range based on the `MYSITE` variable
-
-> (1,000,000,000 * MYSITE) - ((1,000,000,000 * (MYSITE + 1)) - 1)
-
-### Primary Key Allocations
+## Primary Key Allocations
 
 Assigning a unique set of primary key values to each instance of BETYdb allows each distributed system to create new records that can later be shared, and to import new records from other databases.
 
@@ -28,9 +15,9 @@ Any changes to existing records should be done on the server that owns that
 | Virginia Tech| | | 4 | 4,000,000,001-5,000,000,000|
 | Virtual Machine|localhost|  https://localhost:6480/bety| 99 | 99,000,000,000-a zillion|
 
-### How it works
+## How it works
 
-#### Exporting Data
+### Exporting Data
 
 The [dump.bety.sh](https://github.com/PecanProject/pecan/blob/master/scripts/dump.bety.sh) script does the following:
 * dumps all data except:
@@ -45,11 +32,17 @@ Output:
 * schema as .sql file, named after the most recent value in migrations table, to ensure that the data can be loaded (schema versions must match in order to sync)
 * each table exported as a csv file, and tar-zipped. (psql function '\copy')
 
-#### Importing Data
+### Instructions for Importing Exporting Data
 
-The [load.bety.sh](https://github.com/PecanProject/pecan/blob/master/scripts/load.bety.sh) script will import data from other servers.
+You can sync a local instance of the BETYdb database with other instances. The [load.bety.sh](https://github.com/PecanProject/pecan/blob/master/scripts/load.bety.sh) script will import data from other servers.
 
-### Tests
+```sh
+MYSITE=X REMOTESITE=Y load.bety.sh
+```
+
+This will set the number range based on the `MYSITE` variable
+
+> (1,000,000,000 * MYSITE) - ((1,000,000,000 * (MYSITE + 1)) - 1)
 
 ## Feedback Tab
 
