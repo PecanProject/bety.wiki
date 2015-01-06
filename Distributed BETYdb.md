@@ -15,7 +15,7 @@ Any changes to existing records should be done on the server that owns that
 | Virginia Tech| | | 4 | 4,000,000,001-5,000,000,000|
 | Virtual Machine|localhost|  https://localhost:6480/bety| 99 | 99,000,000,000-a zillion|
 
-## How it works
+## Syncing Databases
 
 ### Exporting Data
 
