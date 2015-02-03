@@ -6,12 +6,12 @@
 
 The [dump.bety.sh](https://github.com/PecanProject/pecan/blob/master/scripts/dump.bety.sh) script does the following:
 * dumps all data except:
- * traits or yields where access_level < 3 or checked = -1 
+ * traits or yields where access_level < 3 or checked = -1
+ * runs and workflows contents (After implementing benchmarking, we will need to dump reference runs.) 
 * anonymizes users
  * sets user1 to carya/illinois with access_level =1, page_access_level = 1, 
  * other users get access_level = 3, page_access_level = 4. 
  * Users id's are preserved in order to allow admin to identify issues that are uncovered in anonymized version of db.
- * runs, workflows contents not dumped (after implementing benchmarking, we will need to dump reference runs)
 
 Output: 
 * schema as .sql file, named after the most recent value in migrations table, to ensure that the data can be loaded (schema versions must match in order to sync)
