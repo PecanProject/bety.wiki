@@ -34,7 +34,7 @@ This will set the number range based on the `MYSITE` variable
 
 Assigning a unique set of primary key values to each instance of BETYdb allows each distributed system to create new records that can later be shared, and to import new records from other databases.
 
-Any changes to existing records should be done on the server that owns that
+Any changes to existing records should be done on the server that owns that record.
 
 |Institution | server | url | id | allocated primary key values| 
 |---|---|---|---|---|
