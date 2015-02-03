@@ -6,7 +6,7 @@
 
 The [dump.bety.sh](https://github.com/PecanProject/pecan/blob/master/scripts/dump.bety.sh) script does the following:
 * dumps all data except:
- * (access_level > 3 and checked != 0) restricted tables: traits, yields, input tables 
+ * traits or yields where access_level < 3 or checked = -1 
 * anonymizes users
  * sets user1 to carya/illinois with access_level =1, page_access_level = 1, 
  * other users get access_level = 3, page_access_level = 4. 
