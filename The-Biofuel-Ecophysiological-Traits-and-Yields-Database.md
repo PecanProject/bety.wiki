@@ -8,6 +8,9 @@ production of cellulosic biofuel crops. While the content of BETYdb is
 agronomic, the structure of the database itself is general and can
 therefore be used more generally for ecosystem studies.
 
+Note that this document does not cover the suite of tables used by PEcAn. 
+These are covered in the PEcAn documentation.
+
 ## Objectives
 
 A major motivation of the biofuel industry is to reduce greenhouse gas
