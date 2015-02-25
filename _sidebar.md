@@ -2,7 +2,7 @@
 
 #### [Data Entry Workflow](https://authorea.com/users/5574/articles/6800)
 
-#### [Data Access](https://authorea.com/users/5574/articles/6800)
+#### [Data Access](https://www.authorea.com/users/5574/articles/7062)
 
 #### [[Database Description and User's Guide | The-Biofuel-Ecophysiological-Traits-and-Yields-Database#database-description-and-users-guide]] 
 
