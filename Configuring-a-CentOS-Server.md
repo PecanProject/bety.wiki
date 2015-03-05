@@ -80,14 +80,14 @@ rm inputs.tgz
 
 ###Database Creation
 
-Note ... BETYdb now uses PostgreSQL (as well as MySQL). See the PEcAn wiki for installing the PostgreSQL version.
+See the [PEcAn wiki](https://github.com/PecanProject/pecan/wiki/Installing-PEcAn#installing-bety) for additional information, e.g. on the scripts ([load.bety.sh](https://github.com/PecanProject/pecan/blob/master/scripts/load.bety.sh) is in the PEcAn repo), running the rails and/or php front-ends
 
 ```
-#sets up the user for the bety database
-mysql -u root -p -e "create database test; create database production;"
-mysql -u root -p -e "grant all on bety.* to bety@localhost identified by 'bety';"
-wget -O /usr/local/ebi/updatedb.sh http://isda.ncsa.illinois.edu/~kooper/EBI/updatedb.sh
-chmod 755 /usr/local/ebi/updatedb.sh
+# install database (code assumes password is bety)
+sudo -u postgres createuser -d -l -P -R -S bety
+sudo -u postgres createdb -O bety bety
+sudo -u postgres CREATE=YES REMOTESITE=0 scripts/load.bety.sh
+REMOTESITE=1 scripts/load.bety.sh
 ```
 
 Open up updatedb.sh and remove the two lines
