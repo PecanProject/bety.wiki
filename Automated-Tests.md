@@ -106,7 +106,7 @@ Alternatively, use the the Selenium JavaScript driver in place of Capybara Webki
         RAILS_DEBUG=true bundle exec rspec -t js
    
 
-will run all your JavaScript-based tests using the Selenium JavaScript driver.
+will run all your JavaScript-based tests using the Selenium JavaScript driver.  _As with Capybara Webkit, if you are logging in to a UNIX machine remotely in order to run the tests, you must have X11-forwarding in effect_ (use the -X option to your ssh command).  Otherwise all of your Javascript-enabled tests will time out (but not for a full minute!) and then fail.
 
 With the Selenium JavaScript driver in place, each test having `js: true` in its opening line will be run by opening a copy of Firefox and replicating all of the actions specified in the test.  If you wish to insert a break point at any point in the test so that you can see the state of the browser at that point, add the line `binding.pry` at the point at which you want to suspend the test.  When running the test, pressing `Ctrl-D` at the command line will signal the test to continue.  [Note: `binding.pry` will cause an error if your JavaScript driver is not Selenium.  So if you switch back to running your test under Capybara Webkit, remove or comment out your breakpoints.]
 
