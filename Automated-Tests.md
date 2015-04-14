@@ -67,6 +67,9 @@ This will skip all the tests that have the tag `:js => true` and run all the oth
     ```
     RAILS_ENV=test_js bundle exec rspec --tag js
     ```
+
+**_Note that if you are logging in remotely to run the tests, you will need an X-server running in order to run the tests requiring capybara-webkit!_**
+
 * To run a specific file of tests, run `bundle exec rspec path/to/testfile`, optionally using the --tag option to skip certain tests.
 * You can run a specific test in a file by appending a line number: 
 
