@@ -73,13 +73,11 @@ This will skip all the tests that have the tag `:js => true` and run all the oth
     ```
     webkit_server: cannot connect to X server
     ```
-
 this probably means you connected without the -X option.  If you see the error
 
     ```
     webkit_server: Fatal IO error: client killed
     ```
-
 this probably means the X-server is no longer running.  In either case, re-log in with an X-enabled connection.
 
 * To run a specific file of tests, run `bundle exec rspec path/to/testfile`, optionally using the --tag option to skip certain tests.
