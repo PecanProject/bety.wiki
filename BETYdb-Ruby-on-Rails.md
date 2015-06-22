@@ -4,7 +4,7 @@
 
 [to-do: Add some protocols having to do with versioning and tagging of deployed versions]
 
-At the end of each sprint (or set of sprints, when ready to deploy a new version), the version should be tagged, and a "release" should be created.
+At the end of each sprint (or set of sprints, when ready to deploy a new version), the version should be tagged, and a "release" should be created.  See the [[Release Notes Template | Release-Notes-Template]] page for a sample draft of release notes.
 
 ## Versioning and Tagging
 
