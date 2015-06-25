@@ -6,50 +6,6 @@
 
 At the end of each sprint (or set of sprints, when ready to deploy a new version), the version should be tagged, and a "release" should be created.  See the [[Release Notes Template | Release-Notes-Template]] page for a sample draft of release notes.
 
-## Versioning and Tagging
-
-### Protocol for defining and releasing versions
-
-* **During Sprint**
-
-  1. Merge pull requests into the master branch of PecanProject/bety as
-  necessary (in order to avoid conflicts, preferably within one working
-  day) .
-  1. [to-do: clarify how we handle pre-releases and why they are necessary] Create a [pre-release](https://github.com/PecanProject/bety/releases/new). This should include a list of key expected features to be implemented during the sprint.
-  1. If critical bug fix is required on production server:
-      1. Create a branch off of the currently-deployed master version.  (If subsequent critical bug fixes are later needed, they can also go on this branch.)
-      1. Apply the bug fix to the branch.
-      1. Test on your development machine.
-      1. Push the branch to PecanProject/bety.
-      1. If time permits, pull the branch to pecandev, switch to the branch, do any necessary gem and database updates (see below) and test.
-      1. Repeat the previous step on the production server's beta site.
-      1. Repeat the previous step on the production server's live site.  The live server will now be on a branch until the next sprint release.
-      1. If there were any database structure changes, regenerate the production\_schema.sql file and commit it.
-      1. Tag the currently-deployed version. [to-do: decide on a schema for versioning branch releases]
-      1. Push the tag (and the new production_schema.sql file if it changed) to the repository.
-* **Before Sprint Review**
-  1. Merge any remaining pull requests into master.
-  1. Deploy and test (see below) on `pecandev.igb.illinois.edu:/usr/local/ebi`
-  2. Deploy and test on `ebi-forecast.igb.illinois.edu:/usr/local/beta` (for the sprint-review demo).
-* **After Sprint Review**
-  2. Revise pre-release based on features implemented during sprint.
-  1. If any code changes were made after the sprint review, redeploy and test on pecandev and on ebi-forecast's beta site.
-  1. Deploy and test the latest master version on `ebi-forecast.igb.illinois.edu:/usr/local/ebi`
-  3. Tag the published release.
-  1. Ask David to 
-    * post via the BETYdatabase account on Twitter
-    * add doi to release 
-
-
-### Version Numbering
-
-We loosely follow [semantic versioning](http://semver.org/).
-
-* Any tag of the form betydb\_x.x or betydb\_x.x.x refers to a version that has been tested and deployed.
-* Changes in the first or second digit of the version number mark some
-  significant change.  For example, the change to major version number
-  2.x marks the change to a new user interface.
-
 
 ## Deploying and Testing
 
@@ -129,6 +85,50 @@ structure.  But in case they do not, we want to capture what is
 actually be used live.)
 
 Note that we no longer use the `schema.rb` file (see https://github.com/PecanProject/bety/issues/44).  The `structure.sql` files allow for complete documentation of the database structure, including features that (by default) are not expressible in the `schema.rb` file.  <strong>production_structure.sql is the canonical specification of the complete database schema, the schema which the Rails code is meant to be run against.</strong>
+
+## Versioning and Tagging
+
+### Protocol for defining and releasing versions
+
+* **During Sprint**
+
+  1. Merge pull requests into the master branch of PecanProject/bety as
+  necessary (in order to avoid conflicts, preferably within one working
+  day) .
+  1. [to-do: clarify how we handle pre-releases and why they are necessary] Create a [pre-release](https://github.com/PecanProject/bety/releases/new). This should include a list of key expected features to be implemented during the sprint.
+  1. If critical bug fix is required on production server:
+      1. Create a branch off of the currently-deployed master version.  (If subsequent critical bug fixes are later needed, they can also go on this branch.)
+      1. Apply the bug fix to the branch.
+      1. Test on your development machine.
+      1. Push the branch to PecanProject/bety.
+      1. If time permits, pull the branch to pecandev, switch to the branch, do any necessary gem and database updates (see below) and test.
+      1. Repeat the previous step on the production server's beta site.
+      1. Repeat the previous step on the production server's live site.  The live server will now be on a branch until the next sprint release.
+      1. If there were any database structure changes, regenerate the production\_schema.sql file and commit it.
+      1. Tag the currently-deployed version. [to-do: decide on a schema for versioning branch releases]
+      1. Push the tag (and the new production_schema.sql file if it changed) to the repository.
+* **Before Sprint Review**
+  1. Merge any remaining pull requests into master.
+  1. Deploy and test (see below) on `pecandev.igb.illinois.edu:/usr/local/ebi`
+  2. Deploy and test on `ebi-forecast.igb.illinois.edu:/usr/local/beta` (for the sprint-review demo).
+* **After Sprint Review**
+  2. Revise pre-release based on features implemented during sprint.
+  1. If any code changes were made after the sprint review, redeploy and test on pecandev and on ebi-forecast's beta site.
+  1. Deploy and test the latest master version on `ebi-forecast.igb.illinois.edu:/usr/local/ebi`
+  3. Tag the published release.
+  1. Ask David to 
+    * post via the BETYdatabase account on Twitter
+    * add doi to release 
+
+
+### Version Numbering
+
+We loosely follow [semantic versioning](http://semver.org/).
+
+* Any tag of the form betydb\_x.x or betydb\_x.x.x refers to a version that has been tested and deployed.
+* Changes in the first or second digit of the version number mark some
+  significant change.  For example, the change to major version number
+  2.x marks the change to a new user interface.
 
 ## Commenting in the Rails Models
 
