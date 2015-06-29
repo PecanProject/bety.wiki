@@ -34,7 +34,9 @@ gem install bundler # not needed if you already have bundler
 bundle install # Use the --without option to avoid installing certain groups of Gems; see below.
 exit
 ```
-[Note: If you can't or don't wish to install the capybara-webkit gem, you can comment it out in the Gemfile before running bundle install.]
+[Note: If you can't or don't wish to install the capybara-webkit gem, you can comment it out in the Gemfile before running bundle install.
+
+Note: If you receive "checking for pg_config... no" and the associated errors then you may need update build.pg using the "bundle config" command.  For example, to update the bundle executable with the location of the pg_config command you can run: bundle config build.pg --with-pg-config=/usr/pgsql-9.4/bin/pg_config  This assumes your pg_config is located at /usr/pgsql-9.4/bin/.  Update this path as necessary for your local PostgreSQL/Postgis install]
 
 ### Minimizing Gem Installation
 
