@@ -174,7 +174,7 @@ table also has a *primary key*; the primary key is always `id`, and the
 primary key of a specific table might be identified as `yields.id` . One
 table can reference another table using a *foreign key*; the foreign key
 is given a name using the singular form of the foreign table, and
-underscore, and id, e.g. `traits_id` or `yields_id`.
+underscore, and id, e.g. `trait_id` or `yield_id`.
 
 In some cases, two tables can have multiple references to one another,
 known as a ’many to many’ or ’m:n’ relationship. For example, one
