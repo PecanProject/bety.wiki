@@ -60,7 +60,7 @@ RAILS_ENV=production bundle exec rake db:migrate:status
 touch tmp/restart.txt
 ```
 
-[Note: If you are using RVM version 1.11 or later, you can omit the "bundle exec" portion of all rake commands.  For example, the command above could just be typed as
+[Note: If you are using RVM version 1.11 or later, you can omit the "bundle exec" portion of all rake commands.  For example, the command above could be typed as just
 ```
 RAILS_ENV=production rake db:version
 ```
