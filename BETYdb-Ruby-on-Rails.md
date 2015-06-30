@@ -23,11 +23,12 @@ Here is an outline "script" for deploying a new version of BETYdb to the product
 ```{bash}
 cd /usr/local/ebi # or to the Rails root of the copy you are upgrading
 
-# check the git status to be sure the copy is "clean"
+# Check the git status to be sure the copy is "clean".
+# Generally there shouldn't be any modified files and you should be on the master branch.
 #
-git status        # generally there shouldn't be any modified files and you should be on the master branch
+git status
 
-# Get the latest code from Github
+# Get the latest code from Github.
 #
 git pull
 
@@ -35,7 +36,7 @@ git pull
 #
 # git checkout betydb_x.x
 
-# check the gem bundle
+# Check the gem bundle.
 #
 bundle check
 
@@ -43,12 +44,12 @@ bundle check
 #
 bundle install
 
-# Check for pending migrations:
+# Check for pending migrations.
 #
 RAILS_ENV=production bundle exec rake db:migrate:status
 # The RAILS_ENV setting can be omitted by individual developers who only want to migrate their development databases.
 
-# If there ARE pending migrations, run them (see below)
+# If there ARE pending migrations, run them (see below).
 
 # Tell the server there is new code; you may want to run the automated tests BEFORE restarting the Rails server.
 #
