@@ -57,7 +57,7 @@ summary, we hope to inspire new scientific perspectives on biofuel crop
 ecology that are based on a comprehensive evaluation of available
 knowledge.
 
-All public data in BETYdb is made available under the [Open Data Commons Attribution License (ODC-By) v1.0](http://opendatacommons.org/licenses/by/1-0/). You are free to share, create, and adapt its contents. Data with an access_level field and value <= 2 is is not covered by this license, but may be available for use with consent.
+All public data in BETYdb is made available under the [Open Data Commons Attribution License (ODC-By) v1.0](http://opendatacommons.org/licenses/by/1-0/). You are free to share, create, and adapt its contents. Data in tables having an an access_level column and in rows where the access_level value is 1 or 2 are not covered by this license but may be available for use with consent.
 
 Please cite the source of data as:
 
