@@ -53,7 +53,8 @@ RAILS_ENV=production bundle exec rake db:migrate:status
 
 # If there ARE pending migrations, run them (see below).
 
-# Tell the server there is new code; you may want to run the automated tests BEFORE restarting the Rails server.
+# Tell the server there is new code; you may want to run the automated tests
+# BEFORE restarting the Rails server.
 #
 touch tmp/restart.txt
 ```
