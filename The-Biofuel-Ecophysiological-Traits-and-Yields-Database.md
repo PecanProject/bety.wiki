@@ -183,13 +183,7 @@ single site may be included in multiple citations. Such relationships
 use join tables (also known as "association tables" or "junction tables"). Join tables (e.g. [Table 4](#Table-4), [Table 5](#Table-5), [Table 10](#Table-10), [Table 12](#Table-12), [Table 13](#Table-13))
 combine the names of the two tables being related. For
 example, the table used to link `citations` and `sites` is named
-`citations_sites`. These join tables have two foreign keys (`citation_id` and `site_id` in this example) which together uniquely identify a row of the table (and thus constitute a candidate key).  (For various implementational reasons, these tables also have a surrogate key name `id`, but in general such a key is extraneous.)  Foreign
-keys are identified by `FK: table.column` in the comment fields of the
-database tables where `table` is either a) for 1:many relationships the
-name of the master table in which `column` is the primary key or b) for
-many to many (m:n) relationships, to the auxillary table with `column`
-adjacent to another column with which the m:n relationship is simplified
-into 1:m and 1:n relationships.
+`citations_sites`. These join tables have two foreign keys (`citation_id` and `site_id` in this example) which together uniquely identify a row of the table (and thus constitute a candidate key).  (For various implementational reasons, these tables also have a surrogate key name `id`, but in general such a key is extraneous.)  While foreign key columns are identified implicitly by the naming convention whereby such columns end with the suffix `_id`, foreign keys can be made explicit by imposing a _foreign key constraint_ at the database level.  Such a constraint identifies the table and column which the foreign key refers to and in addition guaranties that a row with the required value exists.  This if there is a foreign-key constraint saying that the column `yields.citation_id` refers to `citations.id`, then if there is a row in the yields table where `cititation_id = 9`, there must also be a row in the citations table where `id = 9`.  Explicit foreign keys show up in the [schema](https://www.betydb.org/schemas) documentation as an entry in the _References_ column of the referring table and as a line between tables in the schema diagrams.
 
 ### Data Tables
 
