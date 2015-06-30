@@ -86,8 +86,8 @@ biomass of the crop throughout the growing season.
 The trait data represent phenotypic traits; these are measurable
 characteristics of an organism. The primary objective of the trait data
 is to allow researchers to model second generation biofuel crops such as
-Miscanthus and Switchgrass. In addition, these data enable evaluation of
-new plant species as potenial biofuel crops. Ecosystem service data
+miscanthus and switchgrass. In addition, these data enable evaluation of
+new plant species as potential biofuel crops. Ecosystem service data
 reflect ecosystem-level observations, and these data are included in the
 traits table.
 
