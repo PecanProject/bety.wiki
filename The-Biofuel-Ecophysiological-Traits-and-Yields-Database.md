@@ -374,6 +374,8 @@ further study.
 
 ### Full Schema: Enhanced Entity-Relationship Model
 
+ **Note: An up-to-date list of the tables in BETYdb along with their descriptions and diagrams of their interrelationships may be found at https://www.betydb.org/schemas.**
+
 [Figure 3](#Figure-3) provides a visualization of the complete schema, including
 interrelationships among tables, of the biofuel database.
 
@@ -392,11 +394,14 @@ interrelationships among tables, of the biofuel database.
 ### Software
 
 
-The BETY-db was originally developed in MySQL and later converted to PostgreSQL using Ruby on Rails and is hosted on a RedHat Linux Server (ebi-forecast.igb.uiuc.edu). 
-BETY-db is a relational database designed in a generic way to facilitate easy
+The BETYdb was originally developed in MySQL and later converted to PostgreSQL.  It uses Ruby on Rails for its web portal and is hosted on a RedHat Linux Server (ebi-forecast.igb.uiuc.edu). 
+BETYdb is a relational database designed in a generic way to facilitate easy
 implementation of additional traits and parameters.
 
-## 8 Software 
+## List of Tables in the BETY Database
+
+ **Note: An up-to-date list of the tables in BETYdb along with their descriptions and diagrams of their interrelationships may be found at https://www.betydb.org/schemas.**
+ 
 <a name="Table-3"></a>  
 ![Alt text] (figures/ug table 3.png "Table 3")   
 
