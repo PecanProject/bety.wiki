@@ -180,11 +180,10 @@ In some cases, two tables can have multiple references to one another,
 known as a ’many to many’ or ’m:n’ relationship. For example, one
 citation may contain data from many sites; at the same time, data from a
 single site may be included in multiple citations. Such relationships
-use lookup tables. Lookup tables (e.g. [Table 4](#Table-4), [Table 5](#Table-5), [Table 10](#Table-10), [Table 12](#Table-12), [Table 13](#Table-13))
-combine the names of the two tables being related, in the case of this
+use join tables (also known as "association tables" or "junction tables"). Join tables (e.g. [Table 4](#Table-4), [Table 5](#Table-5), [Table 10](#Table-10), [Table 12](#Table-12), [Table 13](#Table-13))
+combine the names of the two tables being related. For
 example, the table used to link `citations` and `sites` is named
-`citations_sites`. These lookup tables have two foreign keys, e.g.
-`citation_id` and `site_id` but do not have a primary key The foreign
+`citations_sites`. These join tables have two foreign keys (`citation_id` and `site_id` in this example) which together uniquely identify a row of the table (and thus constitute a candidate key).  (For various implementational reasons, these tables also have a surrogate key name `id`, but in general such a key is extraneous.)  Foreign
 keys are identified by `FK: table.column` in the comment fields of the
 database tables where `table` is either a) for 1:many relationships the
 name of the master table in which `column` is the primary key or b) for
