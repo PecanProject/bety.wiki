@@ -158,7 +158,7 @@ traits and yields tables each have a `user_id` field to record the user
 who originally entered the data.
 
 A complete list of tables along with short descriptions is provided in [Table 2](#Table-2), and a comprehensive
-description of the contents of each table is provided below.
+description of the contents of each table is provided below. **Note: An up-to-date list of the tables in BETYdb along with their descriptions and diagrams of their interrelationships may be found at https://www.betydb.org/schemas.**
 
 <a name="Table-2"></a>  
 ![Alt text] (figures/ug table 2.png "Table 2") 
