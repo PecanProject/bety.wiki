@@ -246,7 +246,7 @@ these are not considered treatments.
 
 For ambiguous cases, the control treatment is assigned to the treatment
 that best approximates the background condition of the system in its
-non-experimental state, for this reason, a treatment that approximates
+non-experimental state; for this reason, a treatment that approximates
 conventional agronomic practice may be labeled ’control’.
 
 #### managements
@@ -257,13 +257,13 @@ irrigation, herbicides, pesticides, as well as harvest method, time and
 frequency.
 
 The **managements** and **treatments** tables are linked through the
-`managements_treatments` lookup ([Table 10](#Table-10)).
+`managements_treatments` table ([Table 10](#Table-10)).
 
 Managements are distinct from treatments in that a management is used to
 describe the agronomic or experimental intervention that occurs at a
-specific time and may have a quantity whereas Treatment is a categorical
+specific time and may have a quantity whereas _treatment_ is a categorical
 identifier of an experimental group. Managements include actions that
-are done to a plant or ecosystem, for example the planting density or
+are done to a plant or ecosystem&mdash;for example the planting density or
 rate of fertilizer application.
 
 In other words, managements are the way a treatment becomes quantified.
