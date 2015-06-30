@@ -198,13 +198,13 @@ be seen in [Table 17](#Table-17) and [Table 20](#Table-20).
 
 The **traits** table contains trait data ([Table 17](#Table-17)). Traits are measurable
 phenotypes that are influenced by a plants genotype and environment.
-Most trait records presently in BETY describe tissue chemistry,
+Most trait records presently in BETYdb describe tissue chemistry,
 photosynthetic parameters, and carbon allocation by plants.
 
 #### yields
 
-The **yields** table includes aboveground biomass in units of Mg
-ha$^{-1}$ ([Table 20](#Table-20)). Biomass harvested in the fall and winter generally
+The **yields** table includes aboveground biomass in units of Mg per
+ha ([Table 20](#Table-20)). Biomass harvested in the fall and winter generally
 represents what a farmer would harvest, whereas spring and summer
 harvests are generally from small samples used to monitor the progress
 of a crop over the course of the growing season. Managements associated
@@ -218,9 +218,9 @@ fertilization history, harvest history, and other useful information.
 
 Each site is described in the **sites** table ([Table 15](#Table-15)). A site can have
 multiple studies and multiple treatments. Sites are identified and
-should be used as the unit of spatial replication; treatments are used
+should be used as the unit of spatial replication; treatments are used to
 identify independent units within a site, and these can be compared to
-other studies at the same site with shared management. ’’Studies’’ are
+other studies at the same site with shared management. ``Studies’’ are
 not identified explicitly but independent studies can be identified via
 shared management entries at the same site.
 
