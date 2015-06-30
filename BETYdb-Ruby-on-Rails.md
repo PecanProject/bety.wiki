@@ -3,7 +3,7 @@
 
 ## Development and Testing
 
-Testing is an integral part of releasing a new version of the BETYdb Rails app. Developers should test prospective code on their development machines prior to submitting a pull request, and code managers should re-test the code before accepting a pull request.  See [running the automated tests | automated-tests].
+Testing is an integral part of releasing a new version of the BETYdb Rails app. Developers should test prospective code on their development machines prior to submitting a pull request, and code managers should re-test the code before accepting a pull request.  See [[running the automated tests | automated-tests]].
 
 
 ## Deploying a new version:
