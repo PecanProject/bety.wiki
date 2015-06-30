@@ -1,4 +1,4 @@
-# Ruby-on-Rails: Upgrading and Deploying
+# Ruby-on-Rails: Developing, Upgrading, and Deploying
 
 ## Deploying a new version:
 
@@ -7,9 +7,9 @@
 At the end of each sprint (or set of sprints, when ready to deploy a new version), the version should be tagged, and a "release" should be created.  See the [[Release Notes Template | Release-Notes-Template]] page for a sample draft of release notes.
 
 
-## Deploying and Testing
+## Testing
 
-Testing on localhost should be done before submitting a pull request and at the time of accepting a pull request.
+Testing is an integral part of releasing a new version of the BETYdb Rails app. Developers should test prospective code on their development machines prior to submitting a pull request, and code managers should re-test the code before accepting a pull request.
 
 To deploy and test the master branch
 
@@ -42,7 +42,7 @@ If you do not wish to install the test pieces you can run `bundle install --with
 [Note: If you can't or don't wish to install the capybara-webkit gem, you can comment it out in the Gemfile.  It is only needed for testing the RSpec tests and it is only needed for a few of them.  To avoid running the tests that require it, run rspec with the "--tag ~js" option.]
 
 
-At this point, the site can be tested, both through the browser and by running the [[automated tests | Testing]].  [To do: write hints for running automated tests on production servers]
+At this point, the site can be tested, both through the browser and by running the [[automated tests]].  [To do: write hints for running automated tests on production servers]
 
 [to-do: protocol for pull requests, testing etc. #48]
 
