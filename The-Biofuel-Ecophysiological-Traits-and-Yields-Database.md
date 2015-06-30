@@ -151,14 +151,13 @@ LeBauer](mailto:dlebauer@illinois.edu).
 ## Tables
 
 
-The database is designed as a relationship database management system
-(RDBMS), following the normalization [Figure 1] (#Figure 1). Each table has a primary key
-field, `id`, which is a unique identifier for each record in the table.
+DETYdb is designed as a relational database, somewhat normalized as shown in the structure diagram [Figure 1] (#Figure 1). Each table has a primary key
+field, `id`, which serves as as surrogate key, a unique identifier for each row in the table.  Most tables have a natural key defined as well, by which rows can be uniquely identified by real-world attributes.
 In addition, each record has `created_at` and `updated_at` fields. The
 traits and yields tables each has a `user_id` field to record the user
 who originally entered the data.
 
-A complete list of tables is provided in [Table 2](#Table 2), and a comprehensive
+A complete list of tables along with short descriptions is provided in [Table 2](#Table 2), and a comprehensive
 description of the contents of each table is provided below.
 
 <a id="Table 2"></a>  
