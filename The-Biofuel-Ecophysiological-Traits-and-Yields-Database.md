@@ -120,7 +120,7 @@ An annotated, interactive schema can be accessed on the website by selecting ["d
 
 <a name="Figure-1"></a>  
 ![Alt text] (figures/ug figure 1.png "Figure 1")  
-**Figure 1**: Abbreviated schema for BETYdb 
+**Figure 1**: Abbreviated schema for BETYdb.  Up-to-date versions of this figure and of the other figures and tables in this document may be found at https://www.betydb.org/schemas. 
 
 ## Design
 
