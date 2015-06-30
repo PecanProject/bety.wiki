@@ -126,8 +126,8 @@ An annotated, interactive schema can be accessed on the website by selecting ["d
 
 
 BETYdb is a relational database that comprehensively documents available
-trait and yield data from diverse plant species [Figure 1](#Figure 1). The underlying
-structure of BETY-db is designed to support meta-analysis and ecological
+trait and yield data from diverse plant species ([Figure 1](#Figure 1)). The underlying
+structure of BETYdb is designed to support meta-analysis and ecological
 modeling. A key feature is the PFT (plant functional type) table which
 allows a user to group species for analysis. On top of the database, we
 have created a web-portal that targets a larger range of end users,
