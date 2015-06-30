@@ -50,7 +50,7 @@ Scientific applications include the development, assessment, and
 prediction of crop yields and ecosystem services in biofuel
 agroecosystems. The database directly supports parameterization and
 validation of ecological, agronomic, engineering, and economic models.
-The initial target end-users of BETY-db version 1.0 are users within EBI
+The initial target end-users of BETYdb version 1.0 are users within EBI
 who aim to support sustainable biofuel production through statistical
 analysis and ecological modeling. By streamlining the process of data
 summary, we hope to inspire new scientific perspectives on biofuel crop
