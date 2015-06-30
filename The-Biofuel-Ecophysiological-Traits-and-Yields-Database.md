@@ -299,17 +299,17 @@ root\_minimum\_diameter has a value of $2$.
 
 #### pfts
 
-The plant functional type (PFT) table, **pfts** is used to group plants
+The plant functional type (PFT) table **pfts** is used to group plants
 for statistical modeling and analysis. Each record in **pfts** contains
 a PFT that is linked to a subset of species in the **species** table.
 This relationship requires the lookup table **pfts\_species** ([Table 13](#Table-13)).
-Furtheromre, each PFT can be associated with a set of trait prior
+Furthermore, each PFT can be associated with a set of trait prior
 probability distributions in the **priors** table ([Table 14](#Table-14)). This relationship
 requires the lookup table **pfts\_priors** ([Table 12](#Table-12)).
 
-In many cases, it is appropriate to use a pre-defined default PFT (e.g.
-`tempdecid` is temperate deciduous trees) In other cases, a user can
-define a new pft to query a specific set of priors or subset of species.
+In many cases, it is appropriate to use a pre-defined default PFT (for example
+`tempdecid` is temperate deciduous trees). In other cases, a user can
+define a new PFT to query a specific set of priors or subset of species.
 For example, there is a PFT for each of the functional types found at
 the EBI Farm prairie. Such project-specific PFTs can be defined as
 `` `projectname`.`pft` `` (i.e. `ebifarm.c4grass` instead of `c4grass`).
