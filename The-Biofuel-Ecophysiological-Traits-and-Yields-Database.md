@@ -424,35 +424,35 @@ implementation of additional traits and parameters.
 <a name="Table-9"></a>  
 ![Alt text] (figures/ug table 9.png "Table 9")     
 
-<a id="Table-10"></a>  
+<a name="Table-10"></a>  
 ![Alt text] (figures/ug table 10.png "Table 10")   
 
-<a id="Table-11"></a>  
+<a name="Table-11"></a>  
 ![Alt text] (figures/ug table 11.png "Table 11")     
 
-<a id="Table-12"></a>  
+<a name="Table-12"></a>  
 ![Alt text] (figures/ug table 12.png "Table 12")   
 
-<a id="Table-13"></a>  
+<a name="Table-13"></a>  
 ![Alt text] (figures/ug table 13.png "Table 13")   
 
-<a id="Table-14"></a>  
+<a name="Table-14"></a>  
 ![Alt text] (figures/ug table 14.png "Table 14")   
 
-<a id="Table-15"></a>  
+<a name="Table-15"></a>  
 ![Alt text] (figures/ug table 15.png "Table 15")   
 
-<a id="Table-16"></a>  
+<a name="Table-16"></a>  
 ![Alt text] (figures/ug table 16.png "Table 16")   
 
-<a id="Table-17"></a>  
+<a name="Table-17"></a>  
 ![Alt text] (figures/ug table 17.png "Table 17")   
 
-<a id="Table-18"></a>  
+<a name="Table-18"></a>  
 ![Alt text] (figures/ug table 18.png "Table 18")   
 
-<a id="Table-19"></a>  
+<a name="Table-19"></a>  
 ![Alt text] (figures/ug table 19.png "Table 19")   
 
-<a id="Table-20"></a>  
+<a name="Table-20"></a>  
 ![Alt text] (figures/ug table 20.png "Table 20")   
