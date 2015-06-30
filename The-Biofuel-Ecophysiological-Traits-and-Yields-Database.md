@@ -237,9 +237,9 @@ treatment name does not have to indicate the level of treatment used in
 a particular treatment&mdash;if required for analysis, this information is
 recorded as a management.
 
-Each study includes a control treatment, when there is no experimental
+Each study includes a control treatment; when there is no experimental
 manipulation, the treatment is considered ’observational’ and listed as
-control. In studies that compare plant traits or yields across different
+"control". In studies that compare plant traits or yields across different
 genotypes, site locations, or other factors that are built in to the
 database, each record is associated with a separate cultivar or site so
 these are not considered treatments.
