@@ -104,7 +104,7 @@ BETYdb contains data from intensive efforts to find data for specific
 species of interest as well as from previous plant trait and yield
 syntheses and other databases. Most of the data currently in the
 database is from plant groups that are the focus of our current research
-[Table 1](#Table 1). These species include perennial grasses, such as Miscanthus
+([Table 1](#Table 1)). These species include perennial grasses, such as Miscanthus
 (*Miscanthus sinensis*) Switchgrass (*Panicum virgatum*), and sugarcane
 (*Saccharyn* spp.). BETY also includes short-rotation woody species,
 including poplar (*Populus* spp.) and willow (*Salix* spp.) and a group
