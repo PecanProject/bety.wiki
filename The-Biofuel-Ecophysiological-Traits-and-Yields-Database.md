@@ -338,7 +338,7 @@ use the same site, these relationships are tracked in the
 
 Because a single study may include multiple treatments and each
 treatment may be associated with multiple citations, these relationships
-are measured in **citations\_treatments** table ([Table 5](#Table-5)).
+are measured in the **citations\_treatments** table ([Table 5](#Table-5)).
 
 #### managements\_treatments
 
@@ -346,23 +346,23 @@ It is clear that one treatment may have many managements, e.g. tillage,
 planting, fertilization. It is also important to note that any
 managements applied to a control plot should, by definition, be
 associated with all of the treatments in an experiment; this is why the
-many-to-many lookup table **managements\_treatments** is required.
+many-to-many association table **managements\_treatments** is required.
 
 #### pfts\_priors
 
-The **pfts\_priors** table allows a many to many relationship between
+The **pfts\_priors** table allows a many-to-many relationship between
 the **pfts** and **priors** tables ([Table 12](#Table-12)). This allows each pft to be
 associated with multiple priors and each prior to be associated with
 multiple pfts.
 
 #### pfts\_species
 
-The **pfts\_species** table allows a many to many relationship between
-the **pfts** and **species** tables ([Table 12](#Table-12)).
+The **pfts\_species** table allows a many-to-many relationship between
+the **pfts** and **species** tables ([Table 13](#Table-13)).
 
 ## Acknowlegments
 
-BETY-db is a product of the Energy Biosciences Institute at the
+BETYdb is a product of the Energy Biosciences Institute at the
 University of Illinois at Urbana-Champaign. Funding for this research
 was provided by British Petroleum through a grant to the Energy
 Biosciences institute. We gratefully acknowledge the great effort of
