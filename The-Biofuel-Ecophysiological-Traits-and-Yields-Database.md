@@ -220,7 +220,7 @@ Each site is described in the **sites** table ([Table 15](#Table-15)). A site ca
 multiple studies and multiple treatments. Sites are identified and
 should be used as the unit of spatial replication; treatments are used to
 identify independent units within a site, and these can be compared to
-other studies at the same site with shared management. ``Studies’’ are
+other studies at the same site with shared management. "Studies" are
 not identified explicitly but independent studies can be identified via
 shared management entries at the same site.
 
@@ -230,11 +230,11 @@ The **treatments** table provides a categorical identifier of a study’s
 experimental treatments, if any ([Table 18](#Table-18)).
 
 Any specific information such as rate of fertilizer application should
-be recorded in the managements table (section. A treatment name is used
+be recorded in the managements table. A treatment name is used
 as a categorical (rather than continuous) variable, and the name relates
 directly to the nomenclature used in the original citation. The
 treatment name does not have to indicate the level of treatment used in
-a particular treatment - if required for analysis, this information is
+a particular treatment&mdash;if required for analysis, this information is
 recorded as a management.
 
 Each study includes a control treatment, when there is no experimental
