@@ -3,15 +3,17 @@
 
 ## Development and Testing
 
-Testing is an integral part of releasing a new version of the BETYdb Rails app. Developers should test prospective code on their development machines prior to submitting a pull request, and code managers should re-test the code before accepting a pull request.  See [[running the automated tests | automated-tests]].
+Testing is an integral part of releasing a new version of the BETYdb Rails app. Developers should test prospective code on their development machines prior to submitting a pull request, and code managers should re-test the code before accepting a pull request.  See [[running the automated tests | automated-tests]] for complete testing instructions.
 
 
 ## Deploying a new version:
 
-At the end of each sprint (or set of sprints, when ready to deploy a new version), the version should be tagged, and a "release" should be created.  See the [[Release Notes Template | Release-Notes-Template]] page for a sample draft of release notes.
+At the end of each sprint (or set of sprints, or when ready to deploy a new version), the version should be tagged, and a "release" should be created.  See the [[Release Notes Template | Release-Notes-Template]] page for a sample draft of release notes.
 
 
-(We use the terms "deploy" and "upgrade" roughly synonymously, but "deploy" connotes what code manager does when providing a new version of BETYdb to, say, the production server, and "upgrade" connotes what developers maintaining there own copies of BETYdb do to keep those copies up-to-date.  The instructions below are written mainly with the code manager in mind, but are easily adapted to the needs of developers or maintainers of private copies of BETYdb.)
+(We use the terms "deploy" and "upgrade" roughly synonymously, but "deploy" connotes what code manager does when providing a new version of BETYdb to, say, the production server, and "upgrade" connotes what developers maintaining there own copies of BETYdb do to keep those copies up-to-date.  Making a new "release" is part of the deployment process but is not part of the upgrade process for individual users.
+
+The instructions below are written mainly with the code manager in mind, but are easily adapted to the needs of developers or maintainers of private copies of BETYdb.)
 
 
 ## Deploying or upgrading to a new version of the BETYdb Rails app
