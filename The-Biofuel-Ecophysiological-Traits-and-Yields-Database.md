@@ -126,7 +126,7 @@ An annotated, interactive schema can be accessed on the website by selecting ["d
 
 
 BETYdb is a relational database that comprehensively documents available
-trait and yield data from diverse plant species ([Figure 1](#Figure 1)). The underlying
+trait and yield data from diverse plant species ([Figure 1](#Figure-1)). The underlying
 structure of BETYdb is designed to support meta-analysis and ecological
 modeling. A key feature is the PFT (plant functional type) table which
 allows a user to group species for analysis. On top of the database, we
@@ -151,16 +151,16 @@ LeBauer](mailto:dlebauer@illinois.edu).
 ## Tables
 
 
-DETYdb is designed as a relational database, somewhat normalized as shown in the structure diagram [Figure 1] (#Figure 1). Each table has a primary key
+DETYdb is designed as a relational database, somewhat normalized as shown in the structure diagram [Figure 1] (#Figure-1). Each table has a primary key
 field, `id`, which serves as surrogate key, a unique identifier for each row in the table.  Most tables have a natural key defined as well, by which rows can be uniquely identified by real-world attributes.
 In addition, most tables have a `created_at` and an `updated_at` column to record row-insertion and update timestamps, and the
 traits and yields tables each have a `user_id` field to record the user
 who originally entered the data.
 
-A complete list of tables along with short descriptions is provided in [Table 2](#Table 2), and a comprehensive
+A complete list of tables along with short descriptions is provided in [Table 2](#Table-2), and a comprehensive
 description of the contents of each table is provided below.
 
-<a id="Table 2"></a>  
+<a id="Table-2"></a>  
 ![Alt text] (figures/ug table 2.png "Table 2") 
 
 
