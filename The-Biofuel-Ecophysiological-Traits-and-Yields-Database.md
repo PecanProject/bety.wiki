@@ -330,19 +330,19 @@ to many rows in another table, and vice-versa; this is called a â€™many-to-manyâ
 
 #### citations\_sites
 
-Because a single study can use multiple sites and multiple studies can
+Because a single study may use multiple sites and multiple studies may
 use the same site, these relationships are tracked in the
 **citation\_sites** table ([Table 4](#Table-4)).
 
 #### citations\_treatments
 
-Because a single study can include multiple treatments and each
-treatment can be associated with multiple citations, these relationships
+Because a single study may include multiple treatments and each
+treatment may be associated with multiple citations, these relationships
 are measured in **citations\_treatments** table ([Table 5](#Table-5)).
 
 #### managements\_treatments
 
-It is clear that one treatment can have many managements, e.g. tillage,
+It is clear that one treatment may have many managements, e.g. tillage,
 planting, fertilization. It is also important to note that any
 managements applied to a control plot should, by definition, be
 associated with all of the treatments in an experiment; this is why the
