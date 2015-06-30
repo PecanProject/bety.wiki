@@ -44,7 +44,7 @@ git pull
 #
 bundle check
 
-# If the the bundle needs to be updated, run this:
+# If the the bundle contains uninstalled Gems, run this:
 #
 bundle install
 
