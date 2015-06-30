@@ -24,7 +24,8 @@ Here is an outline "script" for deploying a new version of BETYdb to the product
 cd /usr/local/ebi # or to the Rails root of the copy you are upgrading
 
 # Check the git status to be sure the copy is "clean".
-# Generally there shouldn't be any modified files and you should be on the master branch.
+# Generally there shouldn't be any modified files and you should be 
+# on the master branch.
 #
 git status
 
@@ -32,7 +33,8 @@ git status
 #
 git pull
 
-# This is usually not necessary, but if there has been code checked in to the master branch since the version to be # released, you will have to back up to it:
+# This is usually not necessary, but if there has been code checked in to the
+# master branch since the version to be # released, you will have to back up to it:
 #
 # git checkout betydb_x.x
 
