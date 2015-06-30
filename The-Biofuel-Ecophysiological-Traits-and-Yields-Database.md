@@ -30,7 +30,7 @@ in a consistent format, and to provide a streamlined interface that
 allows users to enter their own data. These objectives will support
 specific research and collaboration, advance agricultural practices, and
 inform policy decisions. Specifically, BETYdb supports the following
-uses:
+uses, allowing users to:
 
 1.  Carry out statistical analyses to explore the relationships between
     traits
@@ -38,7 +38,7 @@ uses:
 2.  Identify differences among species and functional groups
 
 3.  Access BETYdb from simulation models to look up values for traits
-    and parameter
+    and parameters
 
 4.  Identify gaps in knowledge about biofuel crop traits and model
     parameters to aid rational planning of research activities
