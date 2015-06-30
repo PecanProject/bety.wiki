@@ -118,7 +118,7 @@ An annotated, interactive schema can be accessed on the website by selecting ["d
 **Table 1**: Data from the targeted species-specific data collection for BETYdb. Data are summarized by genus for the top seven genera, and the rest of the data are summarized by plant function type.   
 ![Alt text] (figures/ug table 1.png "Table 1")   
 
-<a id="Figure 1"></a>  
+<a name="Figure 1"></a>  
 ![Alt text] (figures/ug figure 1.png "Figure 1")  
 **Figure 1**: Abbreviated schema for BETYdb 
 
