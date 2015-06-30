@@ -49,7 +49,8 @@ bundle install
 # Check for pending migrations.
 #
 RAILS_ENV=production bundle exec rake db:migrate:status
-# The RAILS_ENV setting can be omitted by individual developers who only want to migrate their development databases.
+# The RAILS_ENV setting can be omitted by individual developers who only want
+# to migrate their development databases.
 
 # If there ARE pending migrations, run them (see below).
 
