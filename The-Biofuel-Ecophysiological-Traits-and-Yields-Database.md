@@ -18,7 +18,7 @@ emissions by providing ecologically and economically sustainable sources
 of fuel and dependence on fossil fuel. The goals of this database are to
 provide a clearinghouse of existing research on potential biofuel crops;
 to provide a source of data on plant ecophysiological traits and yields;
-and to present ecosystem scale re-analysis and forecasts that can
+and to present ecosystem-scale re-analysis and forecasts that can
 support the agronomic, ecological, policy, and economic aspects of the
 biofuel industry. This database will facilitate the scientific advances
 and assessments that this transition will require.
