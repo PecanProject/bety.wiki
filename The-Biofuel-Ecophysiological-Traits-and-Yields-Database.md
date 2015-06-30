@@ -139,12 +139,12 @@ industry.
 
 The [Data Entry
 Workflow](https://authorea.com/users/5574/articles/6800/_show_article)
-provides a complete description of the data entry process. BETY’s web
+provides a complete description of the data entry process. BETYdb’s web
 interface has been developed to facilitate accurate and efficient data
 entry. This interface provides logical workflow to guide the user
 through comprehensively documenting data along with species, site
 information, and experimental methods. This workflow is outlined in the
-BETYdb Data Entry. Data entry requires a login with `Create`
+BETYdb Data Entry Workflow document. Data entry requires a login with `Create`
 permissions, this can be obtained by contacting [David
 LeBauer](mailto:dlebauer@illinois.edu).
 
