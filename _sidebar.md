@@ -1,3 +1,5 @@
+## [[Wiki Home Page | Home ]]
+
 ### For Users:
 
 #### [Data Entry Workflow](https://authorea.com/users/5574/articles/6800)
