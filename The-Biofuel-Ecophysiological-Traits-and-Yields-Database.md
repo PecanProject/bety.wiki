@@ -15,7 +15,7 @@ These are covered in the [[ PEcAn documentation | https://github.com/PecanProjec
 
 A major motivation of the biofuel industry is to reduce greenhouse gas
 emissions by providing ecologically and economically sustainable sources
-of fuel and dependence on fossil fuel. The goal of this database is to
+of fuel and dependence on fossil fuel. The goasl of this database are to
 provide a clearinghouse of existing research on potential biofuel crops,
 to provide a source of data on plant ecophysiological traits and yields,
 and to present ecosystem scale re-analysis and forecasts that can
