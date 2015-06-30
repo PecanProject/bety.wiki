@@ -34,9 +34,11 @@ git status
 git pull
 
 # This is usually not necessary, but if there has been code checked in to the
-# master branch since the version to be # released, you will have to back up to it:
+# master branch since the version to be # released, you will have to back up to it.
+# Note that we tag releases AFTER deploying them, so we can't use the release tag as
+# the git reference.
 #
-# git checkout betydb_x.x
+# git checkout <git reference to version being deployed>
 
 # Check the gem bundle.
 #
