@@ -37,7 +37,7 @@ uses:
 
 2.  Identify differences among species and functional groups
 
-3.  Access BETY-db from simulation models to look up values for traits
+3.  Access BETYdb from simulation models to look up values for traits
     and parameter
 
 4.  Identify gaps in knowledge about biofuel crop traits and model
