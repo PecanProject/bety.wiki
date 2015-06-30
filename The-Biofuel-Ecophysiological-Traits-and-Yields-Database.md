@@ -160,7 +160,7 @@ who originally entered the data.
 A complete list of tables along with short descriptions is provided in [Table 2](#Table-2), and a comprehensive
 description of the contents of each table is provided below.
 
-<a id="Table-2"></a>  
+<a name="Table-2"></a>  
 ![Alt text] (figures/ug table 2.png "Table 2") 
 
 
@@ -180,7 +180,7 @@ In some cases, two tables can have multiple references to one another,
 known as a ’many to many’ or ’m:n’ relationship. For example, one
 citation may contain data from many sites; at the same time, data from a
 single site may be included in multiple citations. Such relationships
-use lookup tables. Lookup tables (e.g. [Table 4](#Table 4), [Table 5](#Table 5), [Table 10](#Table 10), [Table 12](#Table 12), [Table 13](#Table 13))
+use lookup tables. Lookup tables (e.g. [Table 4](#Table-4), [Table 5](#Table-5), [Table 10](#Table-10), [Table 12](#Table-12), [Table 13](#Table-13))
 combine the names of the two tables being related, in the case of this
 example, the table used to link `citations` and `sites` is named
 `citations_sites`. These lookup tables have two foreign keys, e.g.
@@ -197,11 +197,11 @@ into 1:m and 1:n relationships.
 The two data tables, **traits** and **yields**, contain the primary data
 of interest; all of the other tables provide information associated with
 these data points. These two tables are structurally very similar as can
-be seen in [Table 17](#Table 17) and [Table 20](#Table 20).
+be seen in [Table 17](#Table-17) and [Table 20](#Table-20).
 
 #### traits
 
-The **traits** table contains trait data ([Table 17](#Table 17)). Traits are measurable
+The **traits** table contains trait data ([Table 17](#Table-17)). Traits are measurable
 phenotypes that are influenced by a plants genotype and environment.
 Most trait records presently in BETY describe tissue chemistry,
 photosynthetic parameters, and carbon allocation by plants.
@@ -209,7 +209,7 @@ photosynthetic parameters, and carbon allocation by plants.
 #### yields
 
 The **yields** table includes aboveground biomass in units of Mg
-ha$^{-1}$ ([Table 20](#Table 20)). Biomass harvested in the fall and winter generally
+ha$^{-1}$ ([Table 20](#Table-20)). Biomass harvested in the fall and winter generally
 represents what a farmer would harvest, whereas spring and summer
 harvests are generally from small samples used to monitor the progress
 of a crop over the course of the growing season. Managements associated
@@ -221,7 +221,7 @@ fertilization history, harvest history, and other useful information.
 
 #### sites
 
-Each site is described in the **sites** table ([Table 15](#Table 15)). A site can have
+Each site is described in the **sites** table ([Table 15](#Table-15)). A site can have
 multiple studies and multiple treatments. Sites are identified and
 should be used as the unit of spatial replication; treatments are used
 identify independent units within a site, and these can be compared to
@@ -232,7 +232,7 @@ shared management entries at the same site.
 #### treatments
 
 The **treatments** table provides a categorical identifier of a study’s
-experimental treatments, if any ([Table 18](#Table 18)).
+experimental treatments, if any ([Table 18](#Table-18)).
 
 Any specific information such as rate of fertilizer application should
 be recorded in the managements table (section. A treatment name is used
@@ -261,8 +261,8 @@ including planting time and methods, stand age, fertilization,
 irrigation, herbicides, pesticides, as well as harvest method, time and
 frequency.
 
-The **managmenets** and **treatments** tables are linked through the
-`managements_treatments` lookup ([Table 10](#Table 10)).
+The **managements** and **treatments** tables are linked through the
+`managements_treatments` lookup ([Table 10](#Table-10)).
 
 Managements are distinct from treatments in that a management is used to
 describe the agronomic or experimental intervention that occurs at a
@@ -285,10 +285,10 @@ herbicide or fertilizer.
 #### covariates
 
 The **covariates** table is used to record one or more covariates
-associated with each trait record ([Table 6](#Table 6)). Covariates generally indicate the
+associated with each trait record ([Table 6](#Table-6)). Covariates generally indicate the
 environmental or experimental conditions under which a measurement was
 made. The definition of specific covariates can be found in the
-**variables** table ([Table 19](#Table 19)). Covariates are required for many of the traits
+**variables** table ([Table 19](#Table-19)). Covariates are required for many of the traits
 because without covariate information, the trait data will have limited
 value.
 
@@ -307,10 +307,10 @@ root\_minimum\_diameter has a value of $2$.
 The plant functional type (PFT) table, **pfts** is used to group plants
 for statistical modeling and analysis. Each record in **pfts** contains
 a PFT that is linked to a subset of species in the **species** table.
-This relationship requires the lookup table **pfts\_species** ([Table 13](#Table 13)).
+This relationship requires the lookup table **pfts\_species** ([Table 13](#Table-13)).
 Furtheromre, each PFT can be associated with a set of trait prior
-probability distributions in the **priors** table ([Table 14](#Table 14)). This relationship
-requires the lookup table **pfts\_priors** ([Table 12](#Table 12)).
+probability distributions in the **priors** table ([Table 14](#Table-14)). This relationship
+requires the lookup table **pfts\_priors** ([Table 12](#Table-12)).
 
 In many cases, it is appropriate to use a pre-defined default PFT (e.g.
 `tempdecid` is temperate deciduous trees) In other cases, a user can
@@ -322,7 +322,7 @@ the EBI Farm prairie. Such project-specific PFTs can be defined as
 #### variables
 
 The **variables** table includes definitions of different variables used
-in the traits, covariates, and priors tables ([Table 19](#Table 19)). Each variable has a
+in the traits, covariates, and priors tables ([Table 19](#Table-19)). Each variable has a
 `name` field, and is associated with a standardized value for `units`.
 The `description` field provides additional information or context about
 the variable.
@@ -338,13 +338,13 @@ to many’ relationship.
 
 Because a single study can use multiple sites and multiple studies can
 use the same site, these relationships are tracked in the
-**citation\_sites** table ([Table 4](#Table 4)).
+**citation\_sites** table ([Table 4](#Table-4)).
 
 #### citations\_treatments
 
 Because a single study can include multiple treatments and each
 treatment can be associated with multiple citations, these relationships
-are measured in **citations\_treatments** table ([Table 5](#Table 5)).
+are measured in **citations\_treatments** table ([Table 5](#Table-5)).
 
 #### managements\_treatments
 
@@ -357,14 +357,14 @@ many-to-many lookup table **managements\_treatments** is required.
 #### pfts\_priors
 
 The **pfts\_priors** table allows a many to many relationship between
-the **pfts** and **priors** tables ([Table 12](#Table 12)). This allows each pft to be
+the **pfts** and **priors** tables ([Table 12](#Table-12)). This allows each pft to be
 associated with multiple priors and each prior to be associated with
 multiple pfts.
 
 #### pfts\_species
 
 The **pfts\_species** table allows a many to many relationship between
-the **pfts** and **species** tables ([Table 12](#Table 12)).
+the **pfts** and **species** tables ([Table 12](#Table-12)).
 
 ## Acknowlegments
 
@@ -380,18 +380,18 @@ further study.
 
 ### Full Schema: Enhanced Entity-Relationship Model
 
-[Figure 3](#Figure 3) provides a visualization of the complete schema, including
+[Figure 3](#Figure-3) provides a visualization of the complete schema, including
 interrelationships among tables, of the biofuel database.
 
-<a id="Figure 3"></a>  
+<a id="Figure-3"></a>  
 ![Alt text] (figures/ug figure 3.png "figure 3")   
 **Figure 3**: Full schema of BETYdb, showing all tables and relations on the data base
 
 
-[Figure 3.1](#Figure 3.1) provides a visualization of the complete schema, including
+[Figure 3.1](#Figure-3.1) provides a visualization of the complete schema, including
 interrelationships among tables, of the biofuel database.
 
-<a id="Figure 3.1" style="width: 600 height: 400"></a>  
+<a name="Figure 3.1" style="width: 600 height: 400"></a>  
 ![Alt text] (figures/models_brief_small.png "figure 3.1")   
 **Figure 3**: View of Database from perspective of Ruby
 
@@ -403,56 +403,56 @@ BETY-db is a relational database designed in a generic way to facilitate easy
 implementation of additional traits and parameters.
 
 ## 8 Software 
-<a id="Table 3"></a>  
+<a name="Table-3"></a>  
 ![Alt text] (figures/ug table 3.png "Table 3")   
 
-<a id="Table 4"></a>  
+<a name="Table-4"></a>  
 ![Alt text] (figures/ug table 4.png "Table 4")   
 
-<a id="Table 5"></a>  
+<a name="Table-5"></a>  
 ![Alt text] (figures/ug table 5.png "Table 5")   
 
-<a id="Table 6"></a>  
+<a name="Table-6"></a>  
 ![Alt text] (figures/ug table 6.png "Table 6")   
 
-<a id="Table 7"></a>  
+<a name="Table-7"></a>  
 ![Alt text] (figures/ug table 7.png "Table 7")   
 
-<a id="Table 8"></a>  
+<a name="Table-8"></a>  
 ![Alt text] (figures/ug table 8.png "Table 8")   
 
-<a id="Table 9"></a>  
+<a name="Table-9"></a>  
 ![Alt text] (figures/ug table 9.png "Table 9")     
 
-<a id="Table 10"></a>  
+<a id="Table-10"></a>  
 ![Alt text] (figures/ug table 10.png "Table 10")   
 
-<a id="Table 11"></a>  
+<a id="Table-11"></a>  
 ![Alt text] (figures/ug table 11.png "Table 11")     
 
-<a id="Table 12"></a>  
+<a id="Table-12"></a>  
 ![Alt text] (figures/ug table 12.png "Table 12")   
 
-<a id="Table 13"></a>  
+<a id="Table-13"></a>  
 ![Alt text] (figures/ug table 13.png "Table 13")   
 
-<a id="Table 14"></a>  
+<a id="Table-14"></a>  
 ![Alt text] (figures/ug table 14.png "Table 14")   
 
-<a id="Table 15"></a>  
+<a id="Table-15"></a>  
 ![Alt text] (figures/ug table 15.png "Table 15")   
 
-<a id="Table 16"></a>  
+<a id="Table-16"></a>  
 ![Alt text] (figures/ug table 16.png "Table 16")   
 
-<a id="Table 17"></a>  
+<a id="Table-17"></a>  
 ![Alt text] (figures/ug table 17.png "Table 17")   
 
-<a id="Table 18"></a>  
+<a id="Table-18"></a>  
 ![Alt text] (figures/ug table 18.png "Table 18")   
 
-<a id="Table 19"></a>  
+<a id="Table-19"></a>  
 ![Alt text] (figures/ug table 19.png "Table 19")   
 
-<a id="Table 20"></a>  
+<a id="Table-20"></a>  
 ![Alt text] (figures/ug table 20.png "Table 20")   
