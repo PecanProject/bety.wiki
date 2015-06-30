@@ -294,8 +294,8 @@ temperature, and relative humidity.
 
 Other covariates include the size or age of the plant or plant part
 being measured. For example, root respiration is usually measured on
-fine roots, and if the authors define fine root as \<2mm, the covariate
-root\_minimum\_diameter has a value of $2$.
+fine roots, and if the authors define fine root as < 2mm, the covariate
+`root_diameter_max` has a value of 2.
 
 #### pfts
 
