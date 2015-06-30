@@ -24,7 +24,7 @@ biofuel industry. This database will facilitate the scientific advances
 and assessments that the transition to biofuels will require.
 
 
-The objectives of this database are to allow other users access data
+The objectives of this database are to allow other users access to data
 that has been collected from previously published and ongoing research
 in a consistent format, and to provide a streamlined interface that
 allows users to enter their own data. These objectives will support
