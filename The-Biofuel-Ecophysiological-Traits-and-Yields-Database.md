@@ -318,16 +318,15 @@ the EBI Farm prairie. Such project-specific PFTs can be defined as
 
 The **variables** table includes definitions of different variables used
 in the traits, covariates, and priors tables ([Table 19](#Table-19)). Each variable has a
-`name` field, and is associated with a standardized value for `units`.
+`name` field and is associated with a standardized value for `units`.
 The `description` field provides additional information or context about
 the variable.
 
-### Lookup Tables
+### Join Tables
 
 
-Lookup tables are required when each record on one table can be related
-to many records on another table, and vice-versa; this is called a ’many
-to many’ relationship.
+Join tables are required when each row in one table may be related
+to many rows in another table, and vice-versa; this is called a ’many-to-many’ relationship.
 
 #### citations\_sites
 
