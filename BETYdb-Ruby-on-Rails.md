@@ -7,11 +7,15 @@
 At the end of each sprint (or set of sprints, when ready to deploy a new version), the version should be tagged, and a "release" should be created.  See the [[Release Notes Template | Release-Notes-Template]] page for a sample draft of release notes.
 
 
-## Testing
+## Development and Testing
 
-Testing is an integral part of releasing a new version of the BETYdb Rails app. Developers should test prospective code on their development machines prior to submitting a pull request, and code managers should re-test the code before accepting a pull request.
+Testing is an integral part of releasing a new version of the BETYdb Rails app. Developers should test prospective code on their development machines prior to submitting a pull request, and code managers should re-test the code before accepting a pull request.  See [running the automated tests | automated-tests].
 
-To deploy and test the master branch
+## Deploying or upgrading to a new version of the BETYdb Rails app
+
+(We use the terms "deploy" and "upgrade" roughly synonymously, but "deploy" connotes what code manager does when providing a new version of BETYdb to, say, the production server, and "upgrade" connotes what developers maintaining there own copies of BETYdb do to keep those copies up-to-date.  The instructions below are written mainly with the code manager in mind, but are easily adapted to the needs of developers or maintainers of private copies of BETYdb.)
+
+Here is an outline "script" for deploying a new version of BETYdb to the production server:
 
 ```{bash}
 cd /usr/local/ebi # or /usr/local/beta if deploying to beta
