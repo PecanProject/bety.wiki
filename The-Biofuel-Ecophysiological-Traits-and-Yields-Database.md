@@ -153,7 +153,7 @@ LeBauer](mailto:dlebauer@illinois.edu).
 
 DETYdb is designed as a relational database, somewhat normalized as shown in the structure diagram [Figure 1] (#Figure 1). Each table has a primary key
 field, `id`, which serves as surrogate key, a unique identifier for each row in the table.  Most tables have a natural key defined as well, by which rows can be uniquely identified by real-world attributes.
-In addition, most tables have a `created_at` and an `updated_at` column to record row insertion and update timestamps, and the
+In addition, most tables have a `created_at` and an `updated_at` column to record row-insertion and update timestamps, and the
 traits and yields tables each have a `user_id` field to record the user
 who originally entered the data.
 
