@@ -364,8 +364,8 @@ the **pfts** and **species** tables ([Table 13](#Table-13)).
 
 BETYdb is a product of the Energy Biosciences Institute at the
 University of Illinois at Urbana-Champaign. Funding for this research
-was provided by British Petroleum through a grant to the Energy
-Biosciences institute. We gratefully acknowledge the great effort of
+was provided by BP plc through a grant to the Energy
+Biosciences Institute. We gratefully acknowledge the great effort of
 other researchers who generously made their own data available for
 further study.
 
