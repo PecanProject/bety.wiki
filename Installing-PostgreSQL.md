@@ -26,3 +26,36 @@ sudo -u postgres createdb -O bety bety
 psql -U bety
 ```
  
+
+
+### Manually dumping and installing BETYdb
+
+In this example, we are dumping BETY from "betyhost" to "myserver"
+```sh
+ssh betyhost
+pg_dump -U postgres bety > bety_YYYYMMDD.sql
+rsync bety_YYYYMMDD.sql myserver:  
+```
+
+#### Create Copy of BETY
+
+```sh
+ssh myserver
+createdb -U postgres bety_copy
+```
+
+#### Enable PostGIS
+
+```sh
+psql -U postgres
+postgres=# \c bety_copy
+postgres=# CREATE EXTENSION POSTGIS;
+```
+
+Also see [[Creating a New PostGIS Enabled Database Template | Automated-Tests#creating-a-new-postgis-enabled-database-template]]
+
+#### Import database
+
+```shell
+psql -U postgres bety_copy < bety_YYYYMMDD.sql
+```
