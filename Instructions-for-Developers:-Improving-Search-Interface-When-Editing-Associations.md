@@ -14,6 +14,8 @@ These files need to be added:
 * `add_primary_associate.js.erb`
 * `rem_primary_associate.js.erb`
 
+[Note: The convention for Rails join tables is to alphabetize the names, and this convention was also used in naming some of the templates and corresponding actions.  To maintain this convention, some of the file names above should be altered if `primary` follows `associate` alphabetically.  In this case, the file names to use will be `edit_associate_primary.html.erb`, `add_associate_primary.js.erb`, and `rem_associate_primary.js.erb` in place of the names given above, and the names of actions and references to these files in the files themselves will have to be adjusted accordingly.]
+
 Here are step-by-step instructions for making the required changes.  The changes in place for editing sites associated with a citation may serve as a model (see the controller file `citations_controller.rb` and the template files in `app/views/citations`; in the case of the template files, these can simply be copied and a search and replace done to replace the primary and associated table names (use the singular form when doing this):
 
 1. Revise the `_edit_primary_associate.html.erb` partial (copy e.g. `app/views/citations/_edit_citations_sites.html.erb` and replace `citation` and `site` with the appropriate strings).
