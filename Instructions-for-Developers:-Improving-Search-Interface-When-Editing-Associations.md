@@ -26,7 +26,7 @@ Here are step-by-step instructions for making the required changes.  The changes
 6. If needed, add a search scope to the model for `associate` (or write the action in step 5 in a way so that one isn't required).
 7. At this point searching associates on the edit page should work.
 8. Add an `edit.js.erb` Javascript template.
-9. Alter the `edit` action of the controller so that it handles `js` format.  (`render layout` should be `false`, and additional template variables may have to be defined in the action.)
+9. Alter the `edit` action of the controller so that it handles `js` format.  (`render layout` should be `false`, and additional template variables may have to be defined in the action.)  **Also, alter the update action to be ensure that if it renders the edit template on error, it has the variables it needs.**
 10. At this point the "Show only related ..." that appears after doing a search should be functional.
 11. In `routes.rb`, rename the `:edit_primary_associate` route to `:add_primary_associate` and change the method from `post` to `get`.
 12. Rename the corresponding action in the controller and revise this action (use `CitationsController#add_citations_sites` as a model).
