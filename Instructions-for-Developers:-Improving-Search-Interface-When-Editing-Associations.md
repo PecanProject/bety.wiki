@@ -24,7 +24,7 @@ Here are step-by-step instructions for making the required changes.  The changes
 4. Add a `search_associate.js.erb` JavaScript template.
 5. Add a search (`search_associate`) action to the controller.
 6. If needed, add a search scope to the model for `associate` (or write the action in step 5 in a way so that one isn't required).
-7. At this point searching associates on the edit page should work.
+7. At this point searching associates on the edit page should work. (If needed, add an instance variable for the associated collection to the `edit` action.)
 8. Add an `edit.js.erb` Javascript template.
 9. Alter the `edit` action of the controller so that it handles `js` format.  (`render layout` should be `false`, and additional template variables may have to be defined in the action.)  **Also, alter the update action to be ensure that if it renders the edit template on error, it has the variables it needs.**
 10. At this point the "Show only related ..." that appears after doing a search should be functional.
