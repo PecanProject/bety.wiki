@@ -110,16 +110,13 @@ EOF
 
 ## Installing the Database
 
-In the `script` directory of the bety Rails installation, find and run the update.psql.sh script:
+In the `script` directory of the bety Rails installation, find and run the update-betydb.sh script:
 
 ```
-./update.psql.sh
+./update-betydb.sh
 ```
 
-This script assumes:
-*  you don't have a PostgreSQL database named `bety` that you want to keep (_it will erase it if it exists!_) 
-* either (a) you are working on a Mac and are authorized for password-less access to the PostgreSQL command-line tools (dropdb, createdb, psql) as yourself, or 
-    (b) you are _not_ working on a Mac but you _are_ authorized to run `sudo -u postgres ...` and user postgres has password-less access to the PostgreSQL command-line tools (usually the case by default on these systems).
+This script is a wrapper script for the script `load.bety.sh` from the Pecan project.  The latter can be downloaded by running `update-betydb.sh` without options.  Use the `-h` option for more information.
 
 # Updating / Syncing the database
 
