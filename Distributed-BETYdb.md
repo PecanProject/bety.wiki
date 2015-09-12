@@ -43,6 +43,7 @@ Any changes to existing records should be done on the server that owns that reco
 | Brookhaven National Lab|modex.test.bnl.gov|http://modex.test.bnl.gov/bety|  2 | 2,000,000,001-3,000,000,000|
 | Purdue| bety.bio.purdue.edu | http://bety.bio.purdue.edu/ | 3 | 3,000,000,001-4,000,000,000|
 | Virginia Tech| | | 4 | 4,000,000,001-5,000,000,000|
+| University of Wisconsin | tree.aos.wisc.edu | http://tree.aos.wisc.edu:6480/bety | 5 | 5,000,000,001-6,000,000,000|
 | Virtual Machine|localhost|  https://localhost:6480/bety| 99 | 99,000,000,000-a zillion|
 
 ## Feedback Tab
