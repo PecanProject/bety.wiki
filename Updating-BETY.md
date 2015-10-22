@@ -13,6 +13,9 @@ If you are a BETYdb Ruby-on-Rails developer, you probably don't care about losin
     export USERS=YES       # create a stock set of users of various permission levels to use when testing
     ```
 
+**DO NOT RUN THIS IF YOU HAVE DATA IN YOUR DATABASE!!!!!!!!!!!**
+The CREATE=YES **WILL** destroy all data in your database
+
 3. Run `script/update-bety.sh` again with no options.  This will read the config file you just created and use the settings to update your database copy.
 
 
