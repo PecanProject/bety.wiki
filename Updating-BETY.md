@@ -6,6 +6,7 @@ If you are a BETYdb Ruby-on-Rails developer, you probably don't care about losin
 
 1. Run `script/update-bety.sh` without options to download a copy of `load.bety.sh`.
 2. Run `script/update-bety.sh -i` to write a stock configuration file.  This file will contain the following settings:
+
     ```
     export DATABASE=bety   # update database "bety"; change this name as needed
     export CREATE=YES      # completely overwrite the database you are updating with new content
@@ -14,6 +15,7 @@ If you are a BETYdb Ruby-on-Rails developer, you probably don't care about losin
     ```
 
 **DO NOT RUN THIS IF YOU HAVE DATA IN YOUR DATABASE!!!!!!!!!!!**
+
 The CREATE=YES **WILL** destroy all data in your database
 
 3. Run `script/update-bety.sh` again with no options.  This will read the config file you just created and use the settings to update your database copy.
