@@ -49,10 +49,10 @@ Any changes to existing records should be done on the server that owns that reco
 |  |  | | 8 | 5,000,000,001-6,000,000,000|
 |  |  | | 9 | 9,000,000,001-10,000,000,000|
 | TERRA test |  | | 10 | 10,000,000,001-11,000,000,000|
-| TERRA-Ref |  | | 11 | 11,000,000,001-12,000,000,000|
-| TERRA MEPP |  | | 12 | 12,000,000,001-13,000,000,000|
-| TERRA APS-GIEC |  | | 13-20 | 13,000,000,001-21,000,000,000|
-| RESERVED |  | | 13-20 | 13,000,000,001-21,000,000,000|
+| TERRA Ref Danforth |  | | 11 | 11,000,000,001-12,000,000,000|
+| TERRA MEPP UIUC |  | | 12 | 12,000,000,001-13,000,000,000|
+| TERRA APS-GIEC Texas A&M |  | | 13 | 13,000,000,001-21,000,000,000|
+| RESERVED |  | | 14-20 | 14,000,000,001-21,000,000,000|
 | Development / Virtual Machine |localhost| https://localhost:6480/bety| 99 | 99,000,000,000-a zillion|
 
 ## Feedback Tab
