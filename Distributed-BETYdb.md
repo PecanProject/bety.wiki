@@ -61,7 +61,7 @@ New users and 'feedback tab' submissions are sent to all users with Admin privil
  
 ## Design
 
-No one has attempted this yet, but it should be simple to set up a system where each host is able to implement an institution or project specific design (e.g. colors, header, text on the front page). However, please keep the footer with citation information and sponsors intact. 
+[GitHub issue 368](https://github.com/PecanProject/bety/issues/368) will implement the capacity to specify institution or project-specific design elements (e.g. colors, header, title, text, attribution on the front page). 
 
 ## Remaining concerns
 
