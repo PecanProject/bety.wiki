@@ -38,13 +38,22 @@ Any changes to existing records should be done on the server that owns that reco
 
 |Institution | server | url | id | allocated primary key values| 
 |---|---|---|---|---|
-| University of Illinois|ebi-forecast.igb.illinois.edu| https://betydb.org| 0 | 1-1,000,000,000|
+| Energy Biosciences Institute / University of Illinois|ebi-forecast.igb.illinois.edu| https://betydb.org| 0 | 1-1,000,000,000|
 | Boston University| psql-pecan.bu.edu |https://psql-pecan.bu.edu/bety | 1 | 1,000,000,001-2,000,000,000|
 | Brookhaven National Lab|modex.test.bnl.gov|http://modex.test.bnl.gov/bety|  2 | 2,000,000,001-3,000,000,000|
 | Purdue| bety.bio.purdue.edu | http://bety.bio.purdue.edu/ | 3 | 3,000,000,001-4,000,000,000|
 | Virginia Tech| | | 4 | 4,000,000,001-5,000,000,000|
 | University of Wisconsin | tree.aos.wisc.edu | http://tree.aos.wisc.edu:6480/bety | 5 | 5,000,000,001-6,000,000,000|
-| Virtual Machine|localhost|  https://localhost:6480/bety| 99 | 99,000,000,000-a zillion|
+|  |  | | 6 | 5,000,000,001-6,000,000,000|
+|  |  | | 7 | 5,000,000,001-6,000,000,000|
+|  |  | | 8 | 5,000,000,001-6,000,000,000|
+|  |  | | 9 | 9,000,000,001-10,000,000,000|
+| TERRA test |  | | 10 | 10,000,000,001-11,000,000,000|
+| TERRA-Ref |  | | 11 | 11,000,000,001-12,000,000,000|
+| TERRA MEPP |  | | 12 | 12,000,000,001-13,000,000,000|
+| TERRA APS-GIEC |  | | 13-20 | 13,000,000,001-21,000,000,000|
+| RESERVED |  | | 13-20 | 13,000,000,001-21,000,000,000|
+| Development / Virtual Machine |localhost| https://localhost:6480/bety| 99 | 99,000,000,000-a zillion|
 
 ## Feedback Tab
 
