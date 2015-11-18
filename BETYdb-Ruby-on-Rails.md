@@ -75,7 +75,7 @@ If you do not wish to install the test pieces you can run `bundle install --with
 
 At this point, the site can be tested, both through the browser and by running the [[automated tests]].  [To do: write hints for running automated tests on production servers]
 
-[to-do: protocol for pull requests, testing etc. #48]
+_reference:_ [protocol for pull requests, testing etc. were discussed in [#48](https://github.com/PecanProject/bety/issues/48)]
 
 ### Running Migrations
 
