@@ -122,7 +122,7 @@ This script is a wrapper script for the script `load.bety.sh` from the Pecan pro
 
 See instructions [[Updating-BETY]]
 
-# Starting the BetyDB Rails Web Application
+# Starting the BETYdb Rails Web Application
 
 1. cd to the bety directory, the directory you cloned the Rails code to.
 1. Run `rails s`.
