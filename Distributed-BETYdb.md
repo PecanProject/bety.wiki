@@ -44,24 +44,21 @@ Any changes to existing records should be done on the server that owns that reco
 | Purdue| bety.bio.purdue.edu | http://bety.bio.purdue.edu/ | 3 | 3,000,000,001-4,000,000,000|
 | Virginia Tech| | | 4 | 4,000,000,001-5,000,000,000|
 | University of Wisconsin | tree.aos.wisc.edu | http://tree.aos.wisc.edu:6480/bety | 5 | 5,000,000,001-6,000,000,000|
-| _available_  |  | | 6-9 | 5,000,000,001-10,000,000,000|
-| TERRA test |  | terraref.ncsa.illinois.edu/bety-test | 10 | 10,000,000,001-11,000,000,000|
-| TERRA Ref Danforth |  | terraref.ncsa.illinois.edu/bety  | 11 | 11,000,000,001-12,000,000,000|
-| TERRA MEPP UIUC | ebi-forecast.igb.illinois.edu | ebi-forecast.igb.illinois.edu/mepp-bety | 12 | 12,000,000,001-13,000,000,000|
-| TERRA TAMU |  | *.tamu.edu/tamu-bety | 14 | 14,000,000,001-15,000,000,000|
-| RESERVED |  | | 15-20 | 15,000,000,001-21,000,000,000 |
+| TERRA Ref Danforth |  | terraref.ncsa.illinois.edu/bety | 6 | 6,000,000,001-7,000,000,000|
+| TERRA test |  | terraref.ncsa.illinois.edu/bety-test  | 7 | 7,000,000,001-8,000,000,000|
+| TERRA MEPP UIUC | ebi-forecast.igb.illinois.edu | ebi-forecast.igb.illinois.edu/mepp-bety | 8 | 8,000,000,001-9,000,000,000|
+| TERRA TAMU |  | *.tamu.edu/tamu-bety | 9 | 9,000,000,001-10,000,000,000|
 | Development / Virtual Machine |localhost| https://localhost:6480/bety| 99 | 99,000,000,000-a zillion|
 
 ## Feedback Tab
 
 New users and 'feedback tab' submissions are sent to all users with Admin privileges ([gh-56](https://github.com/PecanProject/bety/issues/)).
  
-## Design
+## Planned features
 
-[GitHub issue 368](https://github.com/PecanProject/bety/issues/368) will implement the capacity to specify institution or project-specific design elements (e.g. colors, header, title, text, attribution on the front page). 
+* [GitHub issue 368](https://github.com/PecanProject/bety/issues/368) will implement the capacity to specify institution or project-specific design elements (e.g. colors, header, title, text, attribution on the front page). 
+* to edit data from records owned by another server, must edit on that server (or risk loosing this on next update)
 
-## Remaining concerns
+## Issues
 
 * to get latest data, have to query each server (or can get full dump from one server, but this is as out of date as the last sync)
-* to edit data from records owned by another server, must edit on that server (or risk loosing this on next update)
-* only MsSQL has properly syncing across master databases (others have master and slave, but only write to master, slaves are read-only).
