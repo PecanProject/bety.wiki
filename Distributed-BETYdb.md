@@ -44,15 +44,12 @@ Any changes to existing records should be done on the server that owns that reco
 | Purdue| bety.bio.purdue.edu | http://bety.bio.purdue.edu/ | 3 | 3,000,000,001-4,000,000,000|
 | Virginia Tech| | | 4 | 4,000,000,001-5,000,000,000|
 | University of Wisconsin | tree.aos.wisc.edu | http://tree.aos.wisc.edu:6480/bety | 5 | 5,000,000,001-6,000,000,000|
-|  |  | | 6 | 5,000,000,001-6,000,000,000|
-|  |  | | 7 | 5,000,000,001-6,000,000,000|
-|  |  | | 8 | 5,000,000,001-6,000,000,000|
-|  |  | | 9 | 9,000,000,001-10,000,000,000|
-| TERRA test |  | | 10 | 10,000,000,001-11,000,000,000|
-| TERRA Ref Danforth |  | | 11 | 11,000,000,001-12,000,000,000|
-| TERRA MEPP UIUC |  | | 12 | 12,000,000,001-13,000,000,000|
-| TERRA APS-GIEC Texas A&M |  | | 13 | 13,000,000,001-21,000,000,000|
-| RESERVED |  | | 14-20 | 14,000,000,001-21,000,000,000|
+| _available_  |  | | 6-9 | 5,000,000,001-10,000,000,000|
+| TERRA test |  | terraref.ncsa.illinois.edu/bety-test | 10 | 10,000,000,001-11,000,000,000|
+| TERRA Ref Danforth |  | terraref.ncsa.illinois.edu/bety  | 11 | 11,000,000,001-12,000,000,000|
+| TERRA MEPP UIUC | ebi-forecast.igb.illinois.edu | ebi-forecast.igb.illinois.edu/mepp-bety | 12 | 12,000,000,001-13,000,000,000|
+| TERRA APS-GIEC Texas A&M |  | *.tamu.edu/bety | 13 | 13,000,000,001-14,000,000,000|
+| RESERVED |  | | 14-20 | 14,000,000,001-21,000,000,000 |
 | Development / Virtual Machine |localhost| https://localhost:6480/bety| 99 | 99,000,000,000-a zillion|
 
 ## Feedback Tab
