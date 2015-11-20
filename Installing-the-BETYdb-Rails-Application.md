@@ -110,6 +110,8 @@ EOF
 
 ## Installing the Database
 
+_**Note**_ to join the distributed network of databases, see 
+
 In the `script` directory of the bety Rails installation, find and run the update-betydb.sh script:
 
 ```
