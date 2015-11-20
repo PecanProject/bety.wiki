@@ -48,8 +48,8 @@ Any changes to existing records should be done on the server that owns that reco
 | TERRA test |  | terraref.ncsa.illinois.edu/bety-test | 10 | 10,000,000,001-11,000,000,000|
 | TERRA Ref Danforth |  | terraref.ncsa.illinois.edu/bety  | 11 | 11,000,000,001-12,000,000,000|
 | TERRA MEPP UIUC | ebi-forecast.igb.illinois.edu | ebi-forecast.igb.illinois.edu/mepp-bety | 12 | 12,000,000,001-13,000,000,000|
-| TERRA APS-GIEC Texas A&M |  | *.tamu.edu/bety | 13 | 13,000,000,001-14,000,000,000|
-| RESERVED |  | | 14-20 | 14,000,000,001-21,000,000,000 |
+| TERRA TAMU |  | *.tamu.edu/tamu-bety | 14 | 14,000,000,001-15,000,000,000|
+| RESERVED |  | | 15-20 | 15,000,000,001-21,000,000,000 |
 | Development / Virtual Machine |localhost| https://localhost:6480/bety| 99 | 99,000,000,000-a zillion|
 
 ## Feedback Tab
