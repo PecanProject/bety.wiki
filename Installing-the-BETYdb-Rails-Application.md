@@ -100,12 +100,6 @@ development:
   username: bety
   password: bety
 EOF
-
-# setup login tokens
-cat > config/initializers/site_keys.rb << EOF
-REST_AUTH_SITE_KEY         = 'thisisnotasecret'
-REST_AUTH_DIGEST_STRETCHES = 10
-EOF
 ```
 
 ## Installing the Database
