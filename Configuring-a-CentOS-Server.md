@@ -185,11 +185,10 @@ test:
 EOF
 
 
-# setup login tokens ( actual REST_AUTH_SITE_KEY needs to be replaced with one matching the DB )
-cat > config/initializers/site_keys.rb << EOF
-REST_AUTH_SITE_KEY         = 'thisisnotasecret'
-REST_AUTH_DIGEST_STRETCHES = 10
-EOF
+# setup per-instance configuration
+cp config/application.yml.template config/application.yml
+# Be sure to edit the sample values in application.yml to provide values appropriate to your server.
+# In particular, the actual value for rest_auth_site_key needs to be replaced with one matching the DB you are using.
 
 
 
