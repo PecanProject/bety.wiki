@@ -100,6 +100,12 @@ development:
   username: bety
   password: bety
 EOF
+
+# Optional: Override some of the default configuration settings in config/defaults.yml.
+cp config/application.yml.template config/application.yml
+# Read the comments in the file and set the variable values you are interested in; delete the other settings.
+
+
 ```
 
 ## Installing the Database
