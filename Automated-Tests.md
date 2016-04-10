@@ -1,3 +1,7 @@
+**For the most up-to-date version of this documentation, see https://pecan.gitbooks.io/betydb-documentation/content/automated_tests.html.**
+
+
+
 We use RSpec with Capybara for testing the BETYdb Rails application.  If you are involved in changing code, you should run the entire test suite before submitting a pull request.  If you discover a bug, you may wish to _write_ a failing test that demonstrates the bug, one that will pass once the bug is fixed.
 
 # Running the RSpec tests on BETYdb.
