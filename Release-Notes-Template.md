@@ -24,9 +24,13 @@ See "Database Changes" below.
 
 ### Bug Fixes
 
-* [fix 1]
+#### [fix 1]
 
-* [fix 2]
+[explanation]
+
+#### [fix 2]
+
+[explanation]
 
 ...
 
@@ -48,17 +52,17 @@ The database version for this release is [migration id].
 
 ### Gem Installation (if applicable)
 
-**_Administrators need to run the bundler to install [several] new Ruby Gems and updated versions of existing ones._**
+**_Administrators need to run the bundler to install [[[several] new Ruby Gems] (and) [updated versions of existing ones]]._**
 
 [special instructions, if any, including minimizing installation for non-developers]
 
 
 ## Status of RSpec Tests
 
-* All tests continue to pass when run in the default environment and can be run using the command
+### All tests continue to pass when run in the default environment and can be run using the command
 
     ```
     bundle exec rspec
     ```
 
-Complete details for running the rspec tests are on the updated Wiki page at https://github.com/PecanProject/bety/wiki/Automated-Tests
+Complete instructions for setting up the test database and running the RSpec tests are on the Wiki page at https://github.com/PecanProject/bety/wiki/Automated-Tests
