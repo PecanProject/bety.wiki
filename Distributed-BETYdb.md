@@ -46,7 +46,7 @@ Any changes to existing records should be done on the server that owns that reco
 | University of Wisconsin | tree.aos.wisc.edu | http://tree.aos.wisc.edu:6480/bety | 5 | 5,000,000,001-6,000,000,000|
 | TERRA Ref | 141.142.209.94  | http://terraref.ncsa.illinois.edu/bety | 6 | 6,000,000,001-7,000,000,000|
 | TERRA test | 141.142.209.95 | http://terraref.ncsa.illinois.edu/bety-test  | 7 | 7,000,000,001-8,000,000,000|
-| TERRA MEPP UIUC | ebi-forecast.igb.illinois.edu | ebi-forecast.igb.illinois.edu/mepp-bety | 8 | 8,000,000,001-9,000,000,000|
+| TERRA MEPP UIUC | ebi-forecast.igb.illinois.edu | http://ebi-forecast.igb.illinois.edu/mepp-bety | 8 | 8,000,000,001-9,000,000,000|
 | TERRA TAMU |  | *.tamu.edu/tamu-bety | 9 | 9,000,000,001-10,000,000,000|
 | Ghent      |  |  | 10 | 10,000,000,001 - 11,000,000,000|
 | Development / Virtual Machine |localhost| https://localhost:6480/bety| 99 | 99,000,000,000-a zillion|
