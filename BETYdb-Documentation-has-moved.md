@@ -1,4 +1,4 @@
 BETYdb Documentation has moved:
 
-* repository: github.com/PecanProject/betydb-documentation
+* repository: https://github.com/PecanProject/betydb-documentation
 * website: https://pecan.gitbooks.io/betydb-documentation/content/
